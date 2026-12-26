@@ -1,0 +1,220 @@
+{
+  "status": "draft",
+  "episode": 6,
+  "title": "饭",
+  "quote": "这是饭。吃完就没了。",
+  "quoteBy": "大肥鱼",
+  "cover": "ep6_cover.jpg",
+  "start": "e6_s600",
+  "defaultEntry": "e6_s600",
+  "nextEpisode": 7,
+  "nodes": {
+    "e6_s600": {
+      "video": "ep6_s600_corridor.mp4",
+      "next": "e6_s600b"
+    },
+    "e6_s600b": {
+      "video": "ep6_s600b_sit.mp4",
+      "next": "e6_s601"
+    },
+    "e6_s601": {
+      "video": "ep6_s601_door.mp4",
+      "next": "e6_s602"
+    },
+    "e6_s602": {
+      "video": "ep6_s602_rice.mp4",
+      "next": "e6_s603"
+    },
+    "e6_s603": {
+      "video": "ep6_s603_handoff.mp4",
+      "next": "e6_look"
+    },
+    "e6_look": {
+      "kind": "choiceStill",
+      "still": "ep6_s603_last.png",
+      "choices": [
+        {
+          "label": "看饭盒",
+          "to": "e6_choice1"
+        }
+      ]
+    },
+    "e6_choice1": {
+      "kind": "choiceStill",
+      "still": "ep6_s603_last.png",
+      "choices": [
+        {
+          "label": "接过",
+          "to": "e6_s604"
+        },
+        {
+          "label": "这是配给吗",
+          "to": "e6_ask"
+        },
+        {
+          "label": "退回，说要登记",
+          "to": "e6_s610a"
+        },
+        {
+          "label": "叫人把她带走",
+          "to": "e6_f601"
+        }
+      ]
+    },
+    "e6_ask": {
+      "kind": "review",
+      "still": "ep6_s603_last.png",
+      "reviewLines": [
+        {
+          "text": "这是配给吗。",
+          "color": "#F08A2A",
+          "holdMs": 1800
+        },
+        {
+          "text": "这是饭。吃完就没了。",
+          "color": "#3FA9C9",
+          "holdMs": 2000
+        },
+        {
+          "text": "我这样吃，得体吗。",
+          "color": "#F08A2A",
+          "holdMs": 2200
+        },
+        {
+          "text": "得体是你们的词。我这边叫吃饱。凉了我就白跑。",
+          "color": "#3FA9C9",
+          "holdMs": 3600
+        }
+      ],
+      "next": "e6_choice1b"
+    },
+    "e6_choice1b": {
+      "kind": "choiceStill",
+      "still": "ep6_s603_last.png",
+      "choices": [
+        {
+          "label": "接过",
+          "to": "e6_s604"
+        },
+        {
+          "label": "退回，说要登记",
+          "to": "e6_s610a"
+        },
+        {
+          "label": "叫人把她带走",
+          "to": "e6_f601b"
+        }
+      ]
+    },
+    "e6_s604": {
+      "video": "ep6_s604_take.mp4",
+      "next": "e6_6a_talk"
+    },
+    "e6_6a_talk": {
+      "kind": "review",
+      "still": "ep6_s604_last.png",
+      "reviewLines": [
+        {
+          "text": "家里说，外面的人靠近，是来取什么的。",
+          "color": "#F08A2A",
+          "holdMs": 3000
+        },
+        {
+          "text": "我取你什么。条文又不能拌饭。",
+          "color": "#3FA9C9",
+          "holdMs": 2800
+        },
+        {
+          "text": "……也不是专门给你留的。多煮了。",
+          "color": "#3FA9C9",
+          "holdMs": 2600
+        }
+      ],
+      "next": "e6_s605"
+    },
+    "e6_s605": {
+      "video": "ep6_s605_eat.mp4",
+      "next": "e6_empty"
+    },
+    "e6_empty": {
+      "kind": "choiceStill",
+      "still": "ep6_s605_last.png",
+      "choices": [
+        {
+          "label": "收起空盒",
+          "to": "e6_s606"
+        }
+      ]
+    },
+    "e6_s606": {
+      "video": "ep6_s606_hide.mp4",
+      "next": "e6_s607"
+    },
+    "e6_s607": {
+      "video": "ep6_s607_wait.mp4",
+      "next": "e6_s608"
+    },
+    "e6_s608": {
+      "video": "ep6_s608_second.mp4",
+      "next": "e6_choice2"
+    },
+    "e6_choice2": {
+      "kind": "choiceStill",
+      "still": "ep6_s608_last.png",
+      "choices": [
+        {
+          "label": "能多给一勺吗",
+          "to": "e6_s609"
+        },
+        {
+          "label": "把空盒还回去",
+          "to": "e6_s610b"
+        }
+      ]
+    },
+    "e6_s609": {
+      "video": "ep6_s609_spoon.mp4",
+      "next": "e6_s609b"
+    },
+    "e6_s609b": {
+      "video": "ep6_s609b_after.mp4",
+      "next": null
+    },
+    "e6_s610a": {
+      "video": "ep6_s610a_return.mp4",
+      "next": null
+    },
+    "e6_s610b": {
+      "video": "ep6_s610b_empty.mp4",
+      "next": null
+    },
+    "e6_f601": {
+      "video": "ep6_f601_nod.mp4",
+      "next": "e6_f602"
+    },
+    "e6_f602": {
+      "video": "ep6_f602_white.mp4",
+      "next": "e6_fail"
+    },
+    "e6_fail": {
+      "placeholder": true,
+      "text": "转旁听",
+      "cardSeconds": 1.2,
+      "next": "e6_choice1"
+    },
+    "e6_f601b": {
+      "video": "ep6_f601_nod.mp4",
+      "next": "e6_f602b"
+    },
+    "e6_f602b": {
+      "video": "ep6_f602_white.mp4",
+      "next": "e6_fail2"
+    },
+    "e6_fail2": {
+      "placeholder": true,
+      "text": "转旁听",
+      "cardSeconds": 1.2,
+      "next": "e6_choice1b"
+    }
+  }
+}

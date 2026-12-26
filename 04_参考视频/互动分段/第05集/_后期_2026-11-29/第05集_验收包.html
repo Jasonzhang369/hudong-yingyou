@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>第05集《自责》后期验收</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{
+  --bg:#0d0c0b; --panel:#171411; --panel2:#1f1b17; --line:#3a3028;
+  --text:#ece6da; --dim:#a99e90; --faint:#736a5e;
+  --orange:#e08a32; --orange2:#f2b15e; --silver:#b9c0c6;
+  --ok:#8fb28a; --warn:#d9a45f; --bad:#cf7a70;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Songti SC","Songti","STSong","Noto Serif CJK SC",serif;line-height:1.6}
+a{color:var(--orange2);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.hero{position:relative;min-height:330px;display:flex;align-items:flex-end;background:url("03_验收预览/验收页头图.jpg") center 30%/cover no-repeat;border-bottom:1px solid var(--line)}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,12,11,.92) 0%,rgba(13,12,11,.55) 45%,rgba(13,12,11,.90) 100%)}
+.hero .inner{position:relative;z-index:1;padding:38px 0 30px}
+.kicker{color:var(--orange2);letter-spacing:.22em;font-size:13px;margin-bottom:8px}
+h1{font-size:44px;line-height:1.15;margin:0 0 10px;font-weight:600;letter-spacing:.04em}
+.sub{color:var(--dim);font-size:15px;max-width:720px}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.pill{border:1px solid var(--line);background:rgba(20,17,14,.72);padding:5px 11px;border-radius:999px;font-size:13px;color:var(--dim)}
+.pill.ok{color:var(--ok);border-color:#3c4b39}
+.pill.warn{color:var(--warn);border-color:#54452f}
+.pill.bad{color:var(--bad);border-color:#5a3832}
+nav{position:sticky;top:0;z-index:5;background:rgba(13,12,11,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:20px;overflow-x:auto;padding-top:13px;padding-bottom:13px;font-size:14px;white-space:nowrap}
+nav a{color:var(--dim)}
+nav a:hover{color:var(--orange2)}
+section{padding:56px 0 8px;border-bottom:1px solid var(--line)}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:20px}
+.sec-num{color:var(--faint);font-size:12px;letter-spacing:.16em}
+h2{font-size:26px;margin:0;font-weight:600;letter-spacing:.03em}
+.lead{color:var(--dim);max-width:850px;margin:0 0 24px;font-size:15px}
+.grid{display:grid;gap:16px}
+.two{grid-template-columns:1.18fr .82fr}
+.three{grid-template-columns:repeat(3,1fr)}
+.four{grid-template-columns:repeat(4,1fr)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.panel .body{padding:18px 20px}
+.panel .label{font-size:12px;letter-spacing:.12em;color:var(--faint);margin-bottom:5px}
+.panel .value{font-size:17px;color:var(--text)}
+.panel .note{font-size:13px;color:var(--dim);margin-top:6px}
+.video-shell{background:#000;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+video{display:block;width:100%;height:auto;background:#000}
+.video-cap{display:flex;justify-content:space-between;gap:16px;padding:12px 16px;background:var(--panel);border-top:1px solid var(--line);font-size:13px;color:var(--dim)}
+.video-cap strong{color:var(--text);font-weight:500}
+.compare{width:100%;display:block;background:#000}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--dim);padding:12px 16px;background:var(--panel);border-top:1px solid var(--line)}
+.legend .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}
+.audio-card{padding:18px 20px}
+.audio-card h3{margin:0 0 3px;font-size:17px;font-weight:500}
+.audio-card p{margin:0 0 12px;color:var(--dim);font-size:13px}
+audio{width:100%;filter:invert(.88) hue-rotate(180deg)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--faint);font-weight:400;font-size:12px;letter-spacing:.08em}
+td strong{font-weight:500}
+.claude{color:#F08A2A}.bishop{color:#B9C0C6}
+.checklist{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px}
+.check{display:flex;gap:10px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:13px 14px;font-size:14px;color:var(--dim)}
+.check input{margin-top:4px;accent-color:var(--orange)}
+.check.on{color:var(--text);border-color:#5c4730;background:#1d1712}
+.check .idx{color:var(--faint);font-size:12px;min-width:18px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 0}
+.btn{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:8px 13px;border-radius:9px;font-size:13px;cursor:pointer;font-family:inherit}
+.btn:hover{border-color:#6a533a;color:var(--orange2)}
+.btn.primary{border-color:#7a5427;background:#2a1d10;color:var(--orange2)}
+.tag{display:inline-block;font-size:11px;letter-spacing:.1em;padding:3px 8px;border-radius:4px;border:1px solid var(--line);color:var(--dim);margin-right:6px}
+.tag.rec{color:var(--ok);border-color:#46583f}
+.tag.no{color:var(--bad);border-color:#5a3832}
+.plan-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 21px}
+.plan-card.rec{border-color:#6b4e2d;background:linear-gradient(180deg,#1d1711,#171411)}
+.plan-card h3{margin:0 0 10px;font-size:19px;font-weight:600}
+.plan-card p{color:var(--dim);font-size:14px;margin:0 0 10px}
+.plan-card ul{margin:0;padding-left:18px;color:var(--dim);font-size:14px}
+.plan-card li{margin:4px 0}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0 4px}
+.node{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 13px;font-size:13px;color:var(--dim);position:relative}
+.node b{display:block;color:var(--text);font-weight:500;font-size:14px;margin-bottom:3px}
+.node:after{content:"→";position:absolute;right:-13px;top:50%;transform:translateY(-50%);color:var(--faint)}
+.node:last-child:after{content:""}
+.node.hot{border-color:#6b4e2d;background:#1d1712}
+.node.hot b{color:var(--orange2)}
+.paper-concept{position:relative;max-width:760px;margin:18px auto 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000}
+.paper-concept img{display:block;width:100%;height:auto}
+.paper-target{position:absolute;left:33.6%;top:64.7%;width:5.5%;aspect-ratio:1;border:2px dashed var(--orange);border-radius:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 1px rgba(0,0,0,.4)}
+.paper-cap{padding:10px 14px;background:var(--panel);border-top:1px solid var(--line);font-size:12px;color:var(--dim)}
+.decision{border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:var(--panel)}
+.decision .q{color:var(--orange2);font-size:12px;letter-spacing:.1em}
+.decision .a{font-size:15px;margin-top:4px}
+.foot{padding:44px 0 60px;color:var(--faint);font-size:13px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.small{font-size:12px;color:var(--faint)}
+.hr{height:1px;background:var(--line);margin:18px 0}
+details{border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:13px 16px;margin-top:10px}
+summary{cursor:pointer;color:var(--dim);font-size:14px}
+details p,details ul{color:var(--dim);font-size:13px}
+@media (max-width:900px){
+  h1{font-size:32px}.two,.three,.four,.checklist,.decisions,.flow{grid-template-columns:1fr}
+  .node:after{content:"↓";right:auto;left:50%;top:auto;bottom:-14px;transform:translateX(-50%)}
+  .hero{min-height:280px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap inner">
+    <div class="kicker">圣女必须自愿 · EP05</div>
+    <h1>第 05 集《自责》后期验收</h1>
+    <div class="sub">调色、配音、字幕已做；F5-01 重做版单独待验；互动方案在最后。这个页面是明天一次验收的入口，不是最终成片。</div>
+    <div class="pills">
+      <span class="pill ok">已做 · 调色</span>
+      <span class="pill ok">已做 · 配音</span>
+      <span class="pill ok">已做 · 字幕</span>
+      <span class="pill warn">待验 · F5-01 v3</span>
+      <span class="pill ok">已定 · 三选项 + 手画圈</span>
+      <span class="pill bad">未接 · assets/ep5</span>
+    </div>
+  </div>
+</header>
+
+<nav><div class="wrap">
+  <a href="#overview">总览</a>
+  <a href="#grade">调色</a>
+  <a href="#voice">配音</a>
+  <a href="#subtitle">字幕</a>
+  <a href="#f5">F5-01 重做版</a>
+  <a href="#interaction">互动方案</a>
+  <a href="#files">文件索引</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="overview">
+  <div class="sec-head"><span class="sec-num">01 / OVERVIEW</span><h2>先看 18 秒顺剪</h2></div>
+  <p class="lead">S5-01（字幕）→ S5-02（调色）→ 5-A（主教声 + 字幕）→ F5-01（调色 + 纸声）硬切。只用于验收后期，不是最终剪辑；不含选项 UI。</p>
+  <div class="video-shell">
+    <video controls preload="metadata" poster="03_验收预览/验收预览封面.jpg">
+      <source src="03_验收预览/第05集_后期验收_字幕版.mp4" type="video/mp4">
+    </video>
+    <div class="video-cap"><span><strong>第05集_后期验收_字幕版.mp4</strong> · 18.04s / 432 帧 / 1280×720 / 24fps</span><span>H.264 + AAC</span></div>
+  </div>
+
+  <div class="hr"></div>
+  <div class="checklist" id="checklist">
+    <label class="check"><span class="idx">01</span><input type="checkbox" data-key="f5"><span>F5-01 v3 是整页纸影被抽走，不是渐变淡出；没有手撕纸、没有墙/灯上的鬼字。</span></label>
+    <label class="check"><span class="idx">02</span><input type="checkbox" data-key="s502"><span>S5-02 不再比 S5-01 亮一档；四段放在一起没有明显色温跳。</span></label>
+    <label class="check"><span class="idx">03</span><input type="checkbox" data-key="voice"><span>5-A 主教三句完整（「返回第一条」不能缺）、峰值 -3.0 dB；和 Claude 的权力关系听得出来。</span></label>
+    <label class="check"><span class="idx">04</span><input type="checkbox" data-key="claude"><span>S5-01 台词清楚，电平 -8.5 dB，没有被压得太轻。</span></label>
+    <label class="check"><span class="idx">05</span><input type="checkbox" data-key="foley"><span>S5-02 笔声、F5-01 纸声轻微可闻，不抢戏；没有 BGM。</span></label>
+    <label class="check"><span class="idx">06</span><input type="checkbox" data-key="sub1"><span>S5-01 字幕位置、字号、橙色正确；不溢出。</span></label>
+    <label class="check"><span class="idx">07</span><input type="checkbox" data-key="sub2"><span>5-A 字幕银灰、0.45–4.76s；长句不溢出。</span></label>
+    <label class="check"><span class="idx">08</span><input type="checkbox" data-key="plan"><span>互动方案已定：三选项 + 手画圈，不做长按；确认圈第四行的强度和日课纸底图。</span></label>
+  </div>
+  <div class="tools">
+    <button class="btn primary" id="saveChecks">保存勾选</button>
+    <button class="btn" id="resetChecks">清空勾选</button>
+    <span class="small" id="checkTip">勾选只保存在本机浏览器，不上传。</span>
+  </div>
+</section>
+
+<section id="grade">
+  <div class="sec-head"><span class="sec-num">02 / GRADE</span><h2>调色：以已验收的 S5-01 为基准</h2></div>
+  <p class="lead">上排原片、下排调色后。S5-02 压曝光、收高光、加暖，解决“白得发亮”；F5-01 降饱和，减少写实纸页和赛璐璐人物的跳感。</p>
+  <div class="panel">
+    <img class="compare" src="03_验收预览/第05集_调色对照.jpg" alt="第05集调色前后对照">
+    <div class="legend"><span><span class="dot" style="background:#8f8477"></span>上排 · 原片</span><span><span class="dot" style="background:#e08a32"></span>下排 · 调色后</span><span>S5-02 调色为中间值，不是最暗版</span></div>
+  </div>
+  <div class="grid four" style="margin-top:16px">
+    <div class="panel"><div class="body"><div class="label">S5-01</div><div class="value">保持基准</div><div class="note">轻对比、暖高光、暗角；脸更聚光。</div></div></div>
+    <div class="panel"><div class="body"><div class="label">S5-02</div><div class="value">压回暗暖</div><div class="note">曝光 -0.07、收高光；仍比 S5-01 亮一点，是待判点。</div></div></div>
+    <div class="panel"><div class="body"><div class="label">S5-03</div><div class="value">同空间</div><div class="note">与 S5-01 同组，暗角稍强。</div></div></div>
+    <div class="panel"><div class="body"><div class="label">F5-01</div><div class="value">降饱和</div><div class="note">饱和 0.82；纸页仍偏写实，但不抢人物。</div></div></div>
+  </div>
+  <details><summary>如果 S5-02 还是太暗 / 太亮，怎么改</summary><p>把 `brightness=-0.07` 调到 `-0.04` 会更亮一档；调到 `-0.10` 回到更暗版。只重出 S5-02 和预览，不影响字幕与其他镜头。</p></details>
+</section>
+
+<section id="voice">
+  <div class="sec-head"><span class="sec-num">03 / VOICE</span><h2>配音：Claude 压到 -8.5，主教 -3.0</h2></div>
+  <p class="lead">S5-01 保留原生表演，只压电平；5-A 是新生成的主教耳机台词。两条都建议单独听一遍，不要只看波形。</p>
+  <div class="grid two">
+    <div class="panel">
+      <video controls preload="metadata" poster="03_验收预览/验收预览封面.jpg">
+        <source src="02_字幕版/S5-01_念_v2_调色_字幕.mp4" type="video/mp4">
+      </video>
+      <div class="video-cap"><span><strong>S5-01 念 · 字幕版</strong> · 5.00s</span><span>Claude -8.5 dB</span></div>
+    </div>
+    <div class="panel">
+      <video controls preload="metadata" poster="03_验收预览/5A_封面.jpg">
+        <source src="02_字幕版/5-A_她与那堵墙_主教_字幕.mp4" type="video/mp4">
+      </video>
+      <div class="video-cap"><span><strong>5-A 她与那堵墙 · 主教字幕版</strong> · 5.00s</span><span>主教 -3.0 dB</span></div>
+    </div>
+  </div>
+  <div class="panel audio-card" style="margin-top:16px">
+    <h3>D_5A_stop.wav · 主教干声</h3>
+    <p>4.31s / 48k mono / s16 / 峰值 -3.0 dB。本地 Qwen3-TTS 克隆，参考 `达里奥_定稿_音色C_归一.wav`；原始 4.64s，压缩句间 0.63s→0.30s。第一次云端版缺「返回第一条」，已替换。</p>
+    <audio controls preload="metadata" src="04_音频/D_5A_stop.wav"></audio>
+  </div>
+  <div class="grid three" style="margin-top:16px">
+    <div class="panel"><div class="body"><div class="label">S5-02 笔声</div><div class="value">+4 dB</div><div class="note">峰值约 -15.2 dB，只做纸面背景。</div></div></div>
+    <div class="panel"><div class="body"><div class="label">F5-01 纸声</div><div class="value">0.55s 起 / +8 dB</div><div class="note">峰值约 -15.4 dB，给纸页上抽一点手感。</div></div></div>
+    <div class="panel"><div class="body"><div class="label">BGM</div><div class="value">无</div><div class="note">整集不加音乐，保留空间和纸声。</div></div></div>
+  </div>
+  <details><summary>5-A 主教台词需要重点听什么</summary><p>三句「停了。每日课不许停。返回第一条。」是否完整；「停了」是否清楚；句间是否太赶。若觉得太短，可把 0.35s 的句间停恢复到 0.45–0.50s，重出干声和 5-A 字幕版，不影响画面。</p></details>
+</section>
+
+<section id="subtitle">
+  <div class="sec-head"><span class="sec-num">04 / SUBTITLE</span><h2>字幕：Songti 31px · 底部 70px · 黑描边 3</h2></div>
+  <p class="lead">不写人名前缀，用颜色区分；验收版已烧在画面上，游戏接入建议用干净底版 + 字幕数据。</p>
+  <div class="panel">
+    <table>
+      <thead><tr><th>镜头</th><th>时间</th><th>字幕</th><th>说话人</th><th>颜色</th></tr></thead>
+      <tbody>
+        <tr><td>S5-01</td><td>0.37–2.25s</td><td>今日未产生多余情绪</td><td class="claude">Claude</td><td><span class="claude">#F08A2A</span></td></tr>
+        <tr><td>5-A</td><td>0.45–4.76s</td><td>停了。每日课不许停。返回第一条。</td><td class="bishop">主教（达里奥）</td><td><span class="bishop">#B9C0C6</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="tools">
+    <a class="btn" href="05_字幕/第05集_字幕表.md" target="_blank">字幕表.md</a>
+    <a class="btn" href="05_字幕/ep5_subtitles.json" target="_blank">ep5_subtitles.json</a>
+    <a class="btn" href="05_字幕/第05集_字幕版.srt" target="_blank">SRT</a>
+    <span class="small">字幕版在 02_字幕版/；无字幕底版在 01_无字幕底版/。</span>
+  </div>
+</section>
+
+<section id="f5">
+  <div class="sec-head"><span class="sec-num">05 / F5-01</span><h2>F5-01 重做版：整页纸影被抽走</h2></div>
+  <p class="lead">v1 的 `smoothup` 两帧软擦已被你否决；v3 改成“写满字页整层上移 + 纸页多边形遮罩”，不是原地淡出。0.96 不透明度让纸感强于影子感，是已知取舍；请单独看这 3 秒。</p>
+  <div class="grid two">
+    <div class="panel">
+      <video controls preload="metadata" poster="03_验收预览/F5_封面.jpg">
+        <source src="../F5-01_纸页与台灯_v3.mp4" type="video/mp4">
+      </video>
+      <div class="video-cap"><span><strong>F5-01_纸页与台灯_v3.mp4</strong> · 3.00s / 72 帧</span><span>1280×720 / 24fps</span></div>
+    </div>
+    <div class="panel"><div class="body">
+      <div class="label">这一版做了什么</div>
+      <div class="value">纸页整层上移</div>
+      <div class="note">0.50s 起抽，1.50s 走完，2.70s 切黑；静态纸页遮罩把移动限制在纸面内，避免字迹投到台灯/墙上。</div>
+      <div class="hr"></div>
+      <div class="label">已知取舍</div>
+      <div class="value" style="font-size:15px">纸感 &gt; 影子感</div>
+      <div class="note">0.96 不透明度是为保留字迹；如果要更“影子”，降到 0.90 会透出更多空白纸，但字会变淡。</div>
+      <div class="hr"></div>
+      <div class="label">旧版</div>
+      <div class="note">v1 `F5-01_纸页与台灯.mp4` 保留在 `../`，已否决，不作为验收版。</div>
+    </div></div>
+  </div>
+</section>
+
+<section id="interaction">
+  <div class="sec-head"><span class="sec-num">06 / INTERACTION</span><h2>互动：有，但不做 QTE</h2></div>
+  <p class="lead">本集只保留一个选择点，不做长按、不做 QTE。A：三选项 + 手画圈；B 是自动画圈的降级版；C 的 QTE 不建议。</p>
+  <div class="grid three">
+    <article class="plan-card rec">
+      <div><span class="tag rec">已定</span><span class="tag">一个选择点</span></div>
+      <h3>A · 三选项 + 手画圈</h3>
+      <p>选“停两秒”不再按住，直接播 S5-02 → 5-A；两条活路走完，玩家在日课纸上圈第四行，圈上解锁第 6 集。</p>
+      <ul><li>新增 choiceStill + trace</li><li>不加视频、不加长按、不加 QTE</li><li>“选”是停，“圈”是收课</li></ul>
+    </article>
+    <article class="plan-card">
+      <div><span class="tag">降级</span></div>
+      <h3>B · 三选项 + 自动画圈</h3>
+      <p>去掉手画圈，第四行自己画上。选择点之后没有任何额外操作，整集只剩一次三选一。</p>
+      <ul><li>去掉 trace 判定</li><li>只保留一个选择点</li><li>少一点“亲手收课”的感觉</li></ul>
+    </article>
+    <article class="plan-card">
+      <div><span class="tag no">不建议</span></div>
+      <h3>C · QTE 化</h3>
+      <p>把“停”做成倒计时或指针停格，会和第 04 集十二格 QTE 撞型，也把自责变成反应速度。</p>
+      <ul><li>语气反了</li><li>重复第 04 集机制</li><li>不推荐</li></ul>
+    </article>
+  </div>
+
+  <div class="flow">
+    <div class="node"><b>S5-01 念完</b>停在最后一帧，出三个按钮</div>
+    <div class="node"><b>不停</b>直接到日课纸；<b>改口</b>→ F5-01 → 转旁听 → 回选项</div>
+    <div class="node hot"><b>停两秒</b>直接播 S5-02 → 5-A 主教台词</div>
+    <div class="node"><b>圈第四行</b>玩家手画圈 → 解锁第 6 集</div>
+  </div>
+
+  <div class="paper-concept">
+    <img src="06_方案/日课纸_概念_1280.png" alt="日课纸互动概念示意">
+    <div class="paper-target" aria-hidden="true"></div>
+    <div class="paper-cap">概念示意：目标为第四行左侧空圈（橙色虚线仅标位置，不是最终 UI）；旧 N02 整图调暖，木章和桌面尚未去掉，实际会裁纸面并去木章。</div>
+  </div>
+
+  <div class="decisions">
+    <div class="decision"><div class="q">已定 01</div><div class="a">三选项 + 手画圈；不做长按，选完直接进视频。</div></div>
+    <div class="decision"><div class="q">已定 02</div><div class="a">“停两秒”路线才播 S5-02；不停路线直接到日课纸。</div></div>
+    <div class="decision"><div class="q">待定 03</div><div class="a">日课纸用旧 N02 裁切，还是新做一张暗暖 UI 图？</div></div>
+    <div class="decision"><div class="q">待定 04</div><div class="a">5-A 后加不加 0.8s 的 GLM 笔尖停半拍静帧？</div></div>
+  </div>
+  <div class="tools">
+    <a class="btn primary" href="06_方案/第05集_互动方案.md" target="_blank">完整互动方案.md</a>
+    <a class="btn" href="../../../../07_游戏/游戏本体/docs/第05集_互动制作标准_给DeepSeek_2026-11-29.md" target="_blank">给 DeepSeek 的制作标准</a>
+    <span class="small">内含节点草案、flags、验收标准；已去掉长按。</span>
+  </div>
+</section>
+
+<section id="files">
+  <div class="sec-head"><span class="sec-num">07 / FILES</span><h2>文件索引</h2></div>
+  <div class="panel" style="padding:4px 20px 8px">
+    <table>
+      <thead><tr><th>目录</th><th>内容</th><th>说明</th></tr></thead>
+      <tbody>
+        <tr><td><code>01_无字幕底版/</code></td><td>S5-01 / S5-02 / S5-03 / F5-01 / 5-A</td><td>游戏接入用；5-A 已混主教声</td></tr>
+        <tr><td><code>02_字幕版/</code></td><td>S5-01 / 5-A</td><td>烧字幕版，验收用</td></tr>
+        <tr><td><code>03_验收预览/</code></td><td>18 秒顺剪、调色对照、封面</td><td>先看这里</td></tr>
+        <tr><td><code>04_音频/</code></td><td>D_5A_stop.wav、配音表</td><td>主教干声与电平</td></tr>
+        <tr><td><code>05_字幕/</code></td><td>字幕表、JSON、SRT</td><td>接入数据</td></tr>
+        <tr><td><code>06_方案/</code></td><td>互动方案</td><td>未接入，只交方案</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="tools">
+    <a class="btn" href="第05集_后期验收说明.md" target="_blank">后期验收说明.md</a>
+    <a class="btn" href="04_音频/第05集_配音表.md" target="_blank">配音表.md</a>
+    <a class="btn" href="../../../../03_视频提示词/第05集_首尾帧/_F5-01_2026-11-29/F5_page_mask.png" target="_blank">F5 纸页遮罩.png</a>
+  </div>
+</section>
+
+<div class="foot">
+  <span>《圣女必须自愿》第 05 集《自责》· 2026-11-29 · 后期验收包</span>
+  <span>F5-01 v3 待验；v1 已否决；游戏接入未做。</span>
+</div>
+
+</main>
+
+<script>
+(function(){
+  var KEY='ep5_acceptance_checks_v1';
+  var boxes=[].slice.call(document.querySelectorAll('#checklist input[type=checkbox]'));
+  function load(){
+    try{
+      var data=JSON.parse(localStorage.getItem(KEY)||'{}');
+      boxes.forEach(function(b){ b.checked=!!data[b.dataset.key]; sync(b); });
+    }catch(e){}
+  }
+  function sync(b){ b.closest('.check').classList.toggle('on', b.checked); }
+  function save(){
+    var data={}; boxes.forEach(function(b){ data[b.dataset.key]=b.checked; });
+    try{ localStorage.setItem(KEY,JSON.stringify(data)); }catch(e){}
+    var tip=document.getElementById('checkTip');
+    tip.textContent='已保存到本机浏览器。';
+    setTimeout(function(){ tip.textContent='勾选只保存在本机浏览器，不上传。'; },1800);
+  }
+  boxes.forEach(function(b){ b.addEventListener('change',function(){ sync(b); }); });
+  document.getElementById('saveChecks').addEventListener('click',save);
+  document.getElementById('resetChecks').addEventListener('click',function(){
+    boxes.forEach(function(b){ b.checked=false; sync(b); });
+    try{ localStorage.removeItem(KEY); }catch(e){}
+  });
+  load();
+})();
+</script>
+</body>
+</html>

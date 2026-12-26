@@ -1,0 +1,40 @@
+{
+  "episode": 5,
+  "title": "自责",
+  "fps": 24,
+  "resolution": "1280x720",
+  "font": {
+    "family": "Songti",
+    "file": "/System/Library/Fonts/Supplemental/Songti.ttc",
+    "size": 31,
+    "border": 3,
+    "borderColor": "black@0.85",
+    "y": "h-70"
+  },
+  "subtitles": [
+    {
+      "id": "E5_S5_01",
+      "shot": "S5-01",
+      "speaker": "Claude",
+      "text": "今日未产生多余情绪",
+      "start": 0.37,
+      "end": 2.25,
+      "color": "#F08A2A",
+      "source": "native",
+      "lineMode": "single"
+    },
+    {
+      "id": "E5_5A_D",
+      "shot": "5-A",
+      "speaker": "主教",
+      "speakerEn": "Dario",
+      "text": "停了。每日课不许停。返回第一条。",
+      "start": 0.45,
+      "end": 4.76,
+      "color": "#B9C0C6",
+      "source": "postVoice",
+      "voiceFile": "voice/D_5A_stop.wav",
+      "lineMode": "single"
+    }
+  ]
+}

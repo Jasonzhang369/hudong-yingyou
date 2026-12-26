@@ -1,0 +1,5 @@
+Duration: 3.5s, 16:9, 1280x720.
+Use first.png as the opening and last.png as the ending.
+Start on an extreme close-up of the B1 glass door: the door is closed; the blue corridor beyond is frosted and blurred; only a short white-dress silhouette and a trace of orange hair are visible through the glass. Then the door slides open and the camera slowly pulls back to reveal Haiku standing in the white corridor outside: short, long orange hair, sunflower hair clip, white dress, blank chest badge, amber eyes. She faces the doorway and extends one hand. Claude's hand waits on the other side of the gap, palm up; the hands do not touch; Claude's face is not shown. The medium shot shows Haiku's full figure, face, and extended hand clearly, so the hand reads as hers. End on the half second before contact.
+Camera: one slow pull-back from extreme close-up to medium; no lateral pan.
+Avoid: a second small figure, reflections, subtitles, watermarks, readable text. Silent plate: no dialogue, voice-over, or speech.
