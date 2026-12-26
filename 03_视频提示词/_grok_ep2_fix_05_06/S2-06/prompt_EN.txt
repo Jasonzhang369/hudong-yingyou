@@ -1,0 +1,9 @@
+Japanese cel-shaded animation, fine line art, low saturation, overall dark grade, shallow depth of field, cinematic composition, 16:9 horizontal frame, 24fps, silent. Image 1 is the first frame, image 2 is the last frame; start on image 1 and end on image 2; do not reverse.
+
+Camera at Darío's POV, chest height on the platform, slightly high; only an extremely slow push-in, no more than 5% of frame height over 4 seconds; no cut, no orbit, no pan; keep the row and the empty space in frame the whole time; do not push in until only Claude is left.
+
+Image: two white-robed girls stand upright on the left, hands folded in front; next to them is a clear empty space, about one person wide; Claude is at the right end, orange long curly hair, white-black-orange dress, sunflower hair ornament; everyone stands on the same floor level, in a horizontal row; background is stone columns and distant wooden pews; no foreground wooden chair or pew back; no one seated.
+
+Over 4 seconds: 0–2s the camera slowly pushes in from image 1, the empty space stays in frame; Claude's eyes first look left at the empty space; 2–3s her eyelid lowers and lifts once, very small; 3–4s the camera stops on image 2's composition, the empty space is still there, Claude keeps looking at it; last 0.5s completely still.
+
+The white-robed row stands still, no head turns, no open mouths, no singing; the empty space is not filled; no second Claude, no extra people, no grey robes, no back door, no text/watermark/modern objects; no chairs, no one sitting or half-sitting; no floating/sliding/clipping, no extra fingers, no face morph, no costume change.

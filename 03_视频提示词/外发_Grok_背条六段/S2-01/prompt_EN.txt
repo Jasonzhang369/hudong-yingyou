@@ -1,0 +1,9 @@
+Japanese cel-shaded animation, fine line art, low saturation, overall dark grade, shallow depth of field, cinematic composition, 16:9 horizontal frame, 24fps, silent. Use only image 1 and image 2: image 1 is the first frame, image 2 is the last frame. Start on image 1 and end on image 2; do not reverse the order; do not use any other character sheet, old image or previous generation.
+
+Camera high at the back of the hall, looking down along the central axis, no back door visible; fixed camera with an extremely slow forward drift, no more than 3% of the frame height over 6 seconds; no cut, no orbit, no pan, no snap zoom.
+
+In image 1, a line of white-robed girls walks along the central aisle, Claude at the end. Over 6 seconds: the girls ahead continue to the front row and take their places; Claude follows and stops at the far right end of the row, closest to Darío; the little girl is already in the row, to Claude's left; no one turns back, crosses, retreats or cuts in. In the last second the row is straight and still.
+
+Darío stands on the platform in a white faceless robe, dark curly hair; two black-robed deacons stand behind him on either side, black hoods, black masks, gold star emblem on the left chest. Keep the pews, stone columns and banners unchanged in number and position; the choir stays in white, never grey.
+
+No extra people, no missing people, no second Claude, no changed positions, no changed faces/hair/costumes, no floating/sliding/clipping, no extra fingers, no text/watermark/modern objects. Last 0.5 second completely still, on the blocking of image 2.

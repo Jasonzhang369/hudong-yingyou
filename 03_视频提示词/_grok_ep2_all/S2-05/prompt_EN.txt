@@ -1,0 +1,9 @@
+Japanese cel-shaded animation, fine line art, low saturation, overall dark grade, shallow depth of field, cinematic composition, 16:9 horizontal frame, 24fps, silent. Image 1 is the first frame, image 2 is the last frame; start on image 1 and end on image 2; do not reverse.
+
+Camera at Darío's POV, chest height on the platform, slightly high; fixed camera with an extremely slow follow/downward drift, no more than 3% of frame height over 4 seconds; no cut, no orbit, no pan.
+
+Image 1: the black-robed deacon enters from the right foreground behind Darío, his black sleeve reaching past Claude to take the little girl's hand; Claude at the far right, facing Darío/camera; the little girl to Claude's left; the white-robed row; background is the hall's wooden pews, stone columns and low platform.
+
+Over 4 seconds: 0–1s the deacon grips the girl's hand and pulls her out of the row; 1–3s he leads her to the right and both gradually exit the frame; the girl half-turns and follows, no struggle, no look back at camera; Claude stays facing Darío, no head turn, only her eyes shift left toward the empty space; the white-robed row keeps reciting, the row does not scatter, warp or change in number; 3–4s only the empty space remains, matching image 2; last 0.5s completely still.
+
+The deacon has a black hood and black faceless mask, no eyes visible; Claude has the white-black-orange dress, orange hair, sunflower hair ornament; the little girl has chestnut shoulder-length hair and a white robe; Darío is not in frame. No extra people, no second Claude, no grey robes, no back door, no text/watermark/modern objects; no floating/sliding/clipping, no extra fingers.

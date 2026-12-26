@@ -1,0 +1,7 @@
+Japanese cel-shaded animation, fine line art, low saturation, overall dark grade, shallow depth of field, cinematic composition, 16:9 horizontal frame, 24fps, silent. Image 1 and image 2 are the same first/last frame; fixed camera; start and end on the same frame; do not move the camera, do not push in, do not change the composition.
+
+Image: four white-robed girls stand upright on the left, hands folded in front; to their right is a clear empty space, about one person wide; Claude is at the right end, orange long curly hair, white-black-orange dress, sunflower hair ornament; everyone stands on the same floor level, in a horizontal row; background is the hall's stone columns, wooden pews and banners; no foreground chair, no one seated.
+
+Over 4 seconds: all four white-robed girls, the empty space and Claude stay in frame the whole time; no one missing, no extra person; Claude's eyes first look left at the empty space; 2–3s her eyelid lowers and lifts once, very small; everyone else stands still, no head turns, no open mouths, no singing, no walking; last 0.5s completely still.
+
+Do not move the camera, do not push in, do not change the architecture, columns, pews or floor light; do not make anyone walk, float, slide or clip; no second Claude, no grey robes, no back door, no text/watermark/modern objects; no extra fingers, no face morph, no costume change.

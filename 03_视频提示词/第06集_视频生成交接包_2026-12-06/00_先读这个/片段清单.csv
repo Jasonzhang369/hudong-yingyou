@@ -1,0 +1,20 @@
+编号,镜号,时长秒,模式,首帧,尾帧,输出文件名,状态,备注
+V6-00B,S6-00B,6,首尾帧,S6-00B_stand.png,S6-00B_claude_sit.png,ep6_s600b_sit.mp4,已生成,背景同源；不要重做
+V6-00,S6-00,10,单帧,S6-00_corridor.png,S6-00_corridor.png,ep6_s600_corridor.mp4,已生成,走廊到后门
+V6-01,S6-01,10,首尾帧,S6-01_cart_empty.png,S6-01_bigfish.png,ep6_s601_door.mp4,已生成,餐车停靠与大肥鱼入场
+V6-02,S6-02,8,首尾帧,S6-02_lid_closed.png,S6-02_rice_open.png,ep6_s602_rice.mp4,已生成,白米饭与梅子
+V6-03,S6-03,10,单帧,S6-03_handoff.png,S6-03_handoff.png,ep6_s603_handoff.mp4,已生成,饭盒停在裙褶前不接触
+V6-04,S6-04,8,首尾帧,S6-04_reach.png,S6-04_grip.png,ep6_s604_take.mp4,已生成,双手接住
+V6-05,S6-05,15,首尾帧,S6-05_eat.png,S6-05_stop.png,ep6_s605_eat.mp4,已生成,台阶吃饭停住
+V6-06,S6-05B,10,首尾帧,S6-05B_plum.png,S6-05B_plum_end.png,ep6_s605b_plum.mp4,已生成,只拍手/袖口/饭盒
+V6-07A,S6-06前半,15,首尾帧,S6-06_wipe.png,S6-06_hide.png,ep6_s606_wipe_hide_a.mp4,待生成,擦盒藏盒
+V6-07B,S6-06后半,7,单帧,S6-06_hide.png,S6-06_hide.png,ep6_s606_wipe_hide_b.mp4,待生成,A+B 后期拼成 ep6_s606_hide.mp4
+V6-08,S6-07,12,首尾帧,S6-07_rise.png,S6-07_wait.png,ep6_s607_wait.mp4,待生成,等车起身
+V6-09,S6-08,8,单帧,S6-02_rice_open.png,S6-02_rice_open.png,ep6_s608_second.mp4,待生成,复用米饭特写
+V6-10,S6-09,10,首尾帧,S6-09_spoon_hover.png,S6-09_spoon_press.png,ep6_s609_spoon.mp4,待生成,一勺
+V6-11,S6-09B,12,首尾帧,S6-09B_scrape.png,S6-09B_empty.png,ep6_s609b_after.mp4,待生成,一勺之后
+V6-12,S6-10A,10,首尾帧,S6-10A_before.png,S6-10A_return.png,ep6_s610a_return.mp4,待生成,退回未接的饭盒
+V6-13,S6-10B,10,单帧,S6-10B_empty_return.png,S6-10B_empty_return.png,ep6_s610b_empty.mp4,待生成,还空盒
+V6-14,F6-01,3,单帧,F6-01_nod.png,F6-01_nod.png,ep6_f601_nod.mp4,待生成,半个点头
+V6-15,F6-02,4,单帧,F6-02_whiterobes.png,F6-02_whiterobes.png,ep6_f602_white.mp4,待生成,白袍学院制服 v1 已定稿
+V6-04A,S6-04A,30,review,S6-04_grip.png,S6-04A_face.png,无,不生成,对白停帧

@@ -1,0 +1,13 @@
+Japanese cel-shaded animation, fine line art, low saturation, overall dark grade, shallow depth of field, cinematic composition, 16:9 horizontal frame, 24fps, silent. Image 1 is the first frame, image 2 is the last frame; start on image 1, but at the 2-second mark hard cut to image 2. Do not show anyone walking across the frame.
+
+Camera completely locked, Darío's POV, chest height on the platform, slightly high; no push-in, no pan, no orbit. There is only one orange-haired character in the entire video: Claude. She is fixed at the right end; her feet, shoulders and hands do not move; only at the end her eyes shift left.
+
+0–1.5s: the black-robed deacon's gloved hand reaches in from the right foreground and closes around the little girl's wrist; the girl has chestnut shoulder-length hair and a white robe, stands to Claude's left; only her wrist is grabbed and her shoulder flinches slightly; she does not step, turn or walk; Claude is not grabbed, does not turn, does not move; the white-robed row stands still and keeps reciting.
+
+1.5–2s: the deacon's black sleeve and cloak sweep from right to left across the right half of the frame, completely covering the girl; do not show her walking, do not show her passing Claude, do not show a position swap.
+
+2s: hard cut to image 2. The girl's place is empty; Claude is still at the right end, facing Darío/camera; the rest of the row is unchanged.
+
+2–4s: the empty space stays empty; Claude's eyes shift left toward it; last 0.5s completely still.
+
+No second Claude, no girl turning into orange hair/long curls/black-white-orange dress, no Claude turning into the girl, no position swap; no extra people, grey robes, back door, text/watermark/modern objects; no floating/sliding/clipping, no extra fingers.

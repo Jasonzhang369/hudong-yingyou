@@ -1,0 +1,9 @@
+Japanese cel-shaded animation, fine line art, low saturation, overall dark grade, shallow depth of field, cinematic composition, 16:9 horizontal frame, 24fps, silent. Image 1 is the first frame, image 2 is the last frame; start on image 1 and end on image 2; do not reverse.
+
+Camera at Darío's POV, chest height on the platform, slightly high; fixed camera with an extremely slow push-in, no more than 5% of frame height over 4 seconds; no cut, no orbit, no pan; end on image 2's medium close-up, no extreme eye close-up.
+
+Image 1: the row, four white-robed girls on the left, Claude at the far right; the space to Claude's left is empty and stays empty; Claude faces Darío/camera; background is the hall's wooden pews, stone columns and low platform.
+
+Over 4 seconds: 0–2s the camera slowly pushes in from image 1's wide shot; Claude's eyes first look left at the empty space; 2–3s her eyelid lowers and lifts once, very small; 3–4s the camera stops on image 2's medium close-up, Claude still looking at the empty space; last 0.5s completely still.
+
+The white-robed row stands still, no head turns, no open mouths, no singing; the empty space is not filled; no second Claude, no extra people, no grey robes, no back door, no text/watermark/modern objects; no floating/sliding/clipping, no extra fingers, no face morph, no costume change.

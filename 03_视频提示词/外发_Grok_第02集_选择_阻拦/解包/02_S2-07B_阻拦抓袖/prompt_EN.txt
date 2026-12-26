@@ -1,0 +1,24 @@
+S2-07B — BLOCK / GRAB THE SLEEVE
+
+16:9, 24fps, 2.5s, silent. Output 1280x720.
+
+IMAGE 1 — THE ONLY COMPOSITION
+Same prayer hall. Claude has stepped half a step out of the row; her right hand is already gripping the black deacon's forearm/sleeve. The small girl in white is at left, chestnut bob, her wrist still free. The deacon's black glove is still in front of the girl's wrist; his hooded head turns toward Claude, black mask facing her. Four white-robed choir girls behind plus the girl = five white robes. Stone columns, red banners with gold sun, wooden pews, floor light patches stay.
+
+ACTION
+0.0–0.5s: Claude's fingers tighten on the black sleeve, the back of her hand taut; her body stays slightly forward, shoulders not relaxed.
+0.5–1.2s: the deacon's black hood/mask turns to Claude, mask facing her; his black glove stays near the girl's wrist but does not close or grab; the girl's eyes shift from the glove to Claude's face.
+1.2–2.0s: Claude's lips stay closed, jaw tight, one breath; she does not speak or lip-sync; the mask stops; background white robes still.
+2.0–2.5s: hold half a second for the off-screen line "take them both" / cut to Darius.
+
+CAMERA
+Locked off, slight handheld breathing. No push/pull, no orbit, no slow motion.
+
+EDIT NOTE
+This is the first frame after the "block him" choice, a hard cut — not a continuous pull-back from the S2-07A end frame. The actual grab is carried by the cut; this shot starts with her hand already gripping and only plays the fingers tightening and the deacon turning, so the camera language does not fight itself.
+
+LOCKS
+No second Claude, no second deacon, no gray robes, no chair, no back door, no extra people. Do not change face or outfit. No hand intersections or extra fingers. No text, watermark, UI, or subtitles.
+
+AUDIO
+Silent; cloth, breath, and footsteps post.

@@ -1,0 +1,18 @@
+S2-09 — BOTH TAKEN / SIDE DOOR
+
+16:9, 24fps, 3.0s, silent. Output 1280x720.
+
+IMAGE 1 — THE ONLY COMPOSITION
+The side door of the prayer hall is open at left; cold corridor light comes in through the frame. Two black-hooded deacons, one on each side: one clamps Claude's right arm/white sleeve, the other clamps the girl's left wrist, leading both toward the side door. Claude's body is angled, pulled half a step forward, her face turned toward frame-right / looking back; the girl's head is down, chestnut bob, white robe, her steps forced. Darius stands on the stone platform at right: white mask, dark curly hair, white robe, black inner, still watching. Four white-robed choir girls stand in place behind; plus the girl being taken, that is five white robes.
+
+ACTION AND CAMERA
+0.0–0.6s: camera holds half a second so the audience reads "one deacon each."
+0.6–1.8s: the two deacons lead them toward the left door; Claude is pulled half a step forward, shoulders still stiff; the girl stumbles half a step, the deacon's hand tightening on her left wrist; the camera slowly trucks left / pulls back, following them to the doorway — no orbit.
+1.8–2.4s: Claude's head turns back for half a second, her eyes sweep the hall / Darius's direction, then return forward; lips closed, no speech, no lip-sync.
+2.4–3.0s: they are taken through the door frame; the frame covers about the left half of the image; corridor light brightens; Darius stays on the platform; background white robes still.
+
+LOCKS
+No extra people, no third deacon, no second Claude, no second girl, no gray robes, no chair, no back door, no text, watermark, UI, or subtitles. Do not change faces or outfits. No hand intersections or extra fingers. Do not let Claude walk by herself or break free.
+
+AUDIO
+Silent; footsteps, cloth, door hinge, corridor wind post.

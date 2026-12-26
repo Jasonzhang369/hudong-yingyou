@@ -1,0 +1,7 @@
+Japanese cel-shaded animation, fine line art, low saturation, overall dark grade, shallow depth of field, cinematic composition, 16:9 horizontal frame, 24fps, silent. Image 1 is the first frame, image 2 is the last frame; start on image 1 and end on image 2; do not reverse.
+
+Close-up of the little girl: chestnut shoulder-length hair, round face, white robe; she faces Darío at the right-front in a three-quarter profile; on the right edge, Claude's white-black-orange shoulder and orange hair; on the left edge, another white-robed girl's shoulder; background is the out-of-focus white-robed row and Darío. She is clearly inside the row, not outside.
+
+She has just said the word "齐" in line 4, "诵声须齐，不得参差", half a beat early. Over 3 seconds: 0–0.3s her mouth is still open, as in image 1; 0.3–1.2s her mouth closes to the state in image 2; 1.2–1.8s her eyes dart once to the right, toward Claude/Darío; 1.8–3s hold; last 0.5s completely still.
+
+No cut, no push-in, no orbit; no wide open mouth, no continuous talking, no actual singing, no head turn, no looking at camera; Claude does not turn her head or move her shoulder; the row behind does not warp and the number of people does not change; no extra people, no second Claude, no text/watermark/modern objects.

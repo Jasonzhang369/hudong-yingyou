@@ -1,0 +1,7 @@
+Japanese cel-shaded animation, fine line art, low saturation, overall dark grade, shallow depth of field, cinematic composition, 16:9 horizontal frame, 24fps, silent. Image 1 and image 2 are the same first/last frame; fixed camera; start and end on the same frame; do not move the camera or change the composition.
+
+Camera at chest height behind and to the right of Darío, near the right deacon; keep the right deacon's black hood, mask edge and gold star emblem on the right edge, about one fifth of the frame, slightly out of focus; mid-ground is Darío's white-robed back and shoulder, face not visible; background is the white-robed choir in a horizontal row, Claude and the little girl at the near end, both facing Darío; the left deacon behind Darío.
+
+Over 3 seconds: Darío says "begin", but his face is away, so no lip movement; only a very slight breath in his shoulder/back, no more than 1% of frame height; the choir stands still, no head turns, no open mouths, no singing, no movement; the two deacons do not turn or move. Last 0.5 second completely still.
+
+No cut, no orbit, no push-in, no pan; no head turn, no raised hand, no extra action; no second Claude, no extra people, no text/watermark/modern objects; do not change columns, banners, pews, number of people or blocking.

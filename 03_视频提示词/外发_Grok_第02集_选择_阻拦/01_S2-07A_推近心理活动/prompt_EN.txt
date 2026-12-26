@@ -1,0 +1,30 @@
+S2-07A — CHOICE PUSH-IN / INNER MONOLOGUE
+
+16:9, 24fps, 3.5s, silent. Output 1280x720. The 2048x1152 reference is for composition only.
+
+IMAGE 1 — EXACT FIRST FRAME
+Frontal medium-wide shot in the prayer hall. Claude is center-right; the small girl in white is at left. A black-gloved deacon hand enters from the right foreground, fingertips about one inch from the girl's wrist and clearly not touching. The girl's wrist is still free, her shoulders slightly shrink. Four white-robed choir girls stand behind in one row; plus the girl, that is five white robes. Stone columns, red banners with gold sun, wooden pews, floor light patches stay as in Image 1.
+
+IMAGE 2 — EXACT LAST FRAME
+A true crop of the same Image 1, not a redraw. The camera has pushed in to a frontal upper-body close-up of Claude: same face, bangs, sunflower hair ornament with black bow, white shirt with black neck bow, black waist cincher. Background is soft bokeh. No girl, no deacon hand, no black sleeve, no chair in frame.
+
+ACTION AND CAMERA
+0.0–0.4s: the black glove's fingertips twitch slightly closer to the girl's wrist, still not touching; her wrist stays free.
+0.4s: Claude's eyes move first, pupils tighten; she is looking at the hand off-screen lower-left, not at the lens.
+0.5–1.7s: the camera performs a fast, smooth push-in along the same frontal lens axis toward Claude's upper body. It is a continuous push, not a cut, not a snap zoom or zoom blur. It starts fast and decelerates, locking on the Image 2 composition at 1.7s.
+1.7–2.2s: the background defocuses progressively into bokeh; the girl and the deacon hand leave the frame naturally during the push.
+2.2–3.5s: almost still — one shallow breath, a slight movement at the hair tips; the last 0.5s is stable for the choice buttons.
+
+PERFORMANCE
+Claude's lips stay closed. She does not shout, speak, or lip-sync. Her expression is tight with dread of what is about to happen, not anger. She never looks into the lens. No blink in the final hold.
+
+BUTTON SAFE AREA
+Keep the bottom 25% of the frame clean; no hands or face there. Buttons are a game UI overlay — do not render buttons, text, or UI in the video.
+
+AUDIO
+Silent. Post audio: Claude's final G2 voice, close, dry, no reverb:
+"She was just half a beat early. Is that enough to take her away?"
+Chinese line: 她只是快了半拍。就要被带走吗？
+
+LOCKS
+No second Claude, no gray robes, no chair, no back door, no extra people. Do not change face, hair color, or outfit. Do not age the girl. Do not turn her hand into someone else's. No text, watermark, UI, or subtitles.

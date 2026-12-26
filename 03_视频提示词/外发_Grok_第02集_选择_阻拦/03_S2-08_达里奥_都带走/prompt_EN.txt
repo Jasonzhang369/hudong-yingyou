@@ -1,0 +1,20 @@
+S2-08 — DARIUS / "TAKE THEM BOTH"
+
+16:9, 24fps, 2.0s, silent. Output 1280x720.
+
+IMAGE 1 — THE ONLY COMPOSITION
+Darius stands on the stone platform in the prayer hall: white mask, dark curly hair, white robe, black inner lining. One black-hooded deacon on each side: black hood, black mask, gold sun emblem on the chest. Background: stone columns, red banners with gold sun. No Claude, no girl, no white-robed choir in frame.
+
+ACTION
+0.0–0.7s: Darius's head turns slowly toward frame-left, the direction Claude and the girl are being taken; the white mask faces left. His right hand lifts a few inches from his side, palm down — a quiet command.
+0.7–1.5s: the hand stops, the mask stops; the two deacons at the sides begin to turn/step, only shoulders and robe hems moving; they do not walk to the foreground.
+1.5–2.0s: hold for the post-production line "take them both."
+
+CAMERA
+Locked medium shot, slight handheld. No push/pull, no orbit, no low angle.
+
+AUDIO
+Silent. Post audio: Darius's final C voice: "Take them both." / Chinese: 都带走。
+
+LOCKS
+No extra people, no second Darius, no gray robes, no chair, no text, watermark, or UI. Do not change face, mask, or outfit. The white mask has no mouth: no lip-sync, no mouth.
