@@ -1,0 +1,95 @@
+{
+  "episode": 3,
+  "title": "答复",
+  "quote": "答复训练。第七课。",
+  "quoteBy": "— 主教（达里奥）",
+  "cover": "ep3_bg_confessional.jpg",
+  "start": "e3_01a_card",
+  "defaultEntry": "e3_01a_card",
+  "nodes": {
+    "e3_01a_card": {
+      "placeholder": true,
+      "text": "第 03 集 · 答复",
+      "cardSeconds": 1,
+      "next": "e3_01a"
+    },
+    "e3_01a": {
+      "video": "ep3_01a_entry_reach.mp4",
+      "next": "e3_time_card",
+      "paper": {
+        "at": 4.2,
+        "until": 6.85,
+        "lines": [
+          "第二节",
+          "你替她上"
+        ]
+      }
+    },
+    "e3_01b_card": {
+      "placeholder": true,
+      "text": "第 03 集 · 答复",
+      "cardSeconds": 1,
+      "next": "e3_01b"
+    },
+    "e3_01b": {
+      "video": "ep3_01b_entry_stay.mp4",
+      "next": "e3_time_card",
+      "paper": {
+        "at": 8.2,
+        "until": 10.9,
+        "lines": [
+          "第一节过了",
+          "第二节：答复"
+        ]
+      }
+    },
+    "e3_02": {
+      "video": "ep3_02_establish.mp4",
+      "next": "e3_03"
+    },
+    "e3_03": {
+      "video": "ep3_03_headset.mp4",
+      "next": "e3_04"
+    },
+    "e3_04": {
+      "video": "ep3_04_terminal.mp4",
+      "next": "e3_answer"
+    },
+    "e3_answer": {
+      "kind": "answer",
+      "frame": "answer.html",
+      "passVideo": "e3_05",
+      "failVideo": "e3_06"
+    },
+    "e3_05": {
+      "kind": "answer-pass",
+      "video": "ep3_05_pass.mp4",
+      "noProgress": true,
+      "postVoice": "voice/D08_after.wav",
+      "postVoiceDelay": 0.1,
+      "postVoiceHoldMs": 4600
+    },
+    "e3_06": {
+      "kind": "answer-fail",
+      "video": "ep3_06_fail.mp4",
+      "noProgress": true,
+      "postVoice": "voice/D09_after.wav",
+      "postVoiceDelay": 0.1,
+      "postVoiceHoldMs": 2600
+    },
+    "e3_end": {
+      "placeholder": true,
+      "text": "结案\n下一节：处置\n按干净。手悬着，不算过。",
+      "cardSeconds": 2.6,
+      "terminal": true,
+      "nextEpisodeEntry": "e4_card"
+    },
+    "e3_time_card": {
+      "placeholder": true,
+      "text": "03:12\nB1 告解室 3 号",
+      "cardSeconds": 1.2,
+      "next": "e3_02"
+    }
+  },
+  "nextEpisode": 4
+}

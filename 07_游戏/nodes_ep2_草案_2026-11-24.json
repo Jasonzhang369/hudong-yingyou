@@ -1,0 +1,71 @@
+{
+  "_draft": "第02集「背条」节点图草案 · 2026-11-24。落地 assets/ep2/ 时删除本注释字段；标【待制作】的 video/voice 文件尚不存在，文件名沿用 ep1 命名习惯。",
+  "_todo": [
+    "ep2_01_主段.mp4：由 v3 角色色_修复版重混音对轨后转入，当前候选源 04_参考视频/互动分段/第02集/第02集_主段_字幕版_v3_角色色_修复.mp4",
+    "ep2_02_定格.mp4：选项前定格帧，建议复用 S2-05_眼皮动.mp4 的静止尾帧（剧本：眼皮动那一帧暂停）",
+    "ep2_03_A_画圈.mp4：成功分支，日课第一行画圈特写",
+    "ep2_fail_1_当堂带出.mp4：Haiku 伸手 + 门口回头 + 黑场字卡「转旁听」",
+    "ep2_fail_2_连坐.mp4：Haiku 双手伸出，两人一起被带出 + 黑场字卡「转旁听」",
+    "ep2_05_收尾.mp4：可选收尾段；若画圈段直接停住可省略本节点",
+    "voice_A_align.wav / voice_B_mistake.wav / voice_C_reach.wav：三条选项点选语音",
+    "ep2_cover.jpg：章节书页剧照"
+  ],
+  "episode": 2,
+  "title": "背条",
+  "quote": "错半拍的，带出去，当晚重来。",
+  "quoteBy": "— 主教（达里奥）",
+  "cover": "ep2_cover.jpg",
+  "start": "e2_card",
+  "nextEpisode": 3,
+  "nodes": {
+    "e2_card": {
+      "placeholder": true,
+      "text": "第 02 集 · 背条",
+      "cardSeconds": 1,
+      "next": "e2_main"
+    },
+    "e2_main": {
+      "video": "ep2_01_主段.mp4",
+      "next": "e2_ask"
+    },
+    "e2_ask": {
+      "video": "ep2_02_定格.mp4",
+      "choices": [
+        {
+          "label": "口型对齐，不转头",
+          "voice": "voice_A_align.wav",
+          "to": "e2_a",
+          "outcome": "对齐"
+        },
+        {
+          "label": "跟着那个错拍出声",
+          "voice": "voice_B_mistake.wav",
+          "to": "e2_fail_1",
+          "outcome": "当堂带出"
+        },
+        {
+          "label": "伸手去拉她",
+          "voice": "voice_C_reach.wav",
+          "to": "e2_fail_2",
+          "outcome": "连坐"
+        }
+      ]
+    },
+    "e2_a": {
+      "video": "ep2_03_A_画圈.mp4",
+      "next": "e2_end"
+    },
+    "e2_fail_1": {
+      "video": "ep2_fail_1_当堂带出.mp4",
+      "back": "e2_ask"
+    },
+    "e2_fail_2": {
+      "video": "ep2_fail_2_连坐.mp4",
+      "back": "e2_ask"
+    },
+    "e2_end": {
+      "video": "ep2_05_收尾.mp4",
+      "next": null
+    }
+  }
+}

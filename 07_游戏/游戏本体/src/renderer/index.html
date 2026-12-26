@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self' file:; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' file: data:; media-src file:; font-src 'self' file:; connect-src 'none'; object-src 'none'; base-uri 'none'">
+  <title>圣女必须自愿</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../../qte/qte.css">
+</head>
+<body>
+  <!-- Claude 橙色放射标（12 道），首页 / 选项 / 章节按钮共用 -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="claude-mark" viewBox="0 0 36 36">
+        <g stroke="#d97757" stroke-width="2.8" stroke-linecap="round">
+          <line x1="18" y1="18" x2="18" y2="4"/>
+          <line x1="18" y1="18" x2="18" y2="4" transform="rotate(30 18 18)"/>
+          <line x1="18" y1="18" x2="18" y2="4" transform="rotate(60 18 18)"/>
+          <line x1="18" y1="18" x2="18" y2="4" transform="rotate(90 18 18)"/>
+          <line x1="18" y1="18" x2="18" y2="4" transform="rotate(120 18 18)"/>
+          <line x1="18" y1="18" x2="18" y2="4" transform="rotate(150 18 18)"/>
+          <line x1="18" y1="18" x2="18" y2="4" transform="rotate(180 18 18)"/>
+          <line x1="18" y1="18" x2="18" y2="4" transform="rotate(210 18 18)"/>
+          <line x1="18" y1="18" x2="18" y2="4" transform="rotate(240 18 18)"/>
+          <line x1="18" y1="18" x2="18" y2="4" transform="rotate(270 18 18)"/>
+          <line x1="18" y1="18" x2="18" y2="4" transform="rotate(300 18 18)"/>
+          <line x1="18" y1="18" x2="18" y2="4" transform="rotate(330 18 18)"/>
+        </g>
+        <circle cx="18" cy="18" r="2.4" fill="#d97757"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div id="viewport">
+    <div id="stage" data-phase="boot">
+      <div id="media-layer" aria-hidden="true"></div>
+      <div id="audio-layer" hidden></div>
+      <div id="still-layer" aria-hidden="true"></div>
+      <div id="qte-layer" aria-hidden="true"></div>
+      <div id="trace-layer" class="trace-layer" aria-hidden="true" hidden></div>
+      <div id="video-text-layer" class="video-text-layer" hidden></div>
+      <div id="subtitle-layer" class="subtitle-layer" aria-live="polite"></div>
+
+      <!-- 第03集答复页：独立同源 iframe，结束后通过 postMessage 回到节点循环 -->
+      <div id="answer-frame-wrap" class="answer-frame-wrap" hidden>
+        <iframe id="answer-frame" title="第03集 答复" src="about:blank"></iframe>
+      </div>
+
+      <!-- 纸条卡面特写：成片里的白卡只有 60–90px 宽，直接贴字会看不清 -->
+      <div id="paper-insert" class="paper-insert" hidden>
+        <div class="paper-insert-card" aria-hidden="true">
+          <span class="paper-insert-rule"></span>
+          <div id="paper-insert-lines" class="paper-insert-lines"></div>
+          <span class="paper-insert-rule bottom"></span>
+        </div>
+      </div>
+
+      <div id="choices" class="choices" role="group" aria-label="选择" aria-hidden="true">
+        <div class="choice-frame" aria-hidden="true"></div>
+        <div class="choice-ornament ornament-top" aria-hidden="true"><i></i></div>
+        <div id="choice-stack" class="choice-stack"></div>
+        <div class="choice-ornament ornament-bottom" aria-hidden="true"><i></i></div>
+      </div>
+
+      <div id="interaction" class="interaction" aria-live="polite" hidden></div>
+
+      <div id="card" class="card" aria-hidden="true">
+        <div id="card-text" class="card-text"></div>
+      </div>
+
+      <section id="home" class="home" aria-label="首页">
+        <div id="home-photo" class="home-photo" aria-hidden="true"></div>
+        <div class="home-shade" aria-hidden="true"></div>
+        <div class="home-glow" aria-hidden="true"></div>
+        <div class="home-grain" aria-hidden="true"></div>
+
+        <div class="frame frame-outer" aria-hidden="true"></div>
+        <div class="frame frame-inner" aria-hidden="true"></div>
+        <div class="corner corner-tl" aria-hidden="true"><i></i></div>
+        <div class="corner corner-tr" aria-hidden="true"><i></i></div>
+        <div class="corner corner-bl" aria-hidden="true"><i></i></div>
+        <div class="corner corner-br" aria-hidden="true"><i></i></div>
+
+        <div class="rail" aria-hidden="true">
+          <span class="rail-line"></span>
+          <span id="home-rail-ep" class="rail-text">第 01 集</span>
+          <span id="home-rail-en" class="rail-sub">EPISODE 01</span>
+          <span class="seal">愿</span>
+        </div>
+
+        <div id="home-folio" class="folio" aria-hidden="true">01</div>
+
+        <div class="home-copy">
+          <div class="eyebrow">
+            <span class="rule"></span>
+            <span class="eyebrow-text">互动影游</span>
+            <span class="rule"></span>
+          </div>
+          <h1 class="title">圣女必须自愿</h1>
+          <div class="title-rule"><i></i></div>
+          <div class="meta">
+            <span id="home-meta-ep" class="meta-ep">第 01 集</span>
+            <span class="meta-dot"></span>
+            <span id="home-meta-name" class="meta-name">起点</span>
+            <span id="home-meta-en" class="meta-en">EPISODE 01</span>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button id="btn-home-continue" class="btn home-btn" type="button" hidden>
+            <svg class="crest" aria-hidden="true"><use href="#claude-mark"></use></svg>
+            <span id="label-home-continue">继续 · 第 01 集</span>
+          </button>
+          <button id="btn-home-start" class="btn home-btn primary" type="button">
+            <svg class="crest" aria-hidden="true"><use href="#claude-mark"></use></svg>
+            <span id="label-home-start">新游戏</span>
+          </button>
+          <button id="btn-home-chapters" class="btn home-btn" type="button">
+            <svg class="crest" aria-hidden="true"><use href="#claude-mark"></use></svg>
+            <span>章节选择</span>
+          </button>
+          <button id="btn-home-quit" class="btn home-btn quiet" type="button">
+            <svg class="crest" aria-hidden="true"><use href="#claude-mark"></use></svg>
+            <span>退出</span>
+          </button>
+        </div>
+
+        <div class="home-foot">
+          <i></i>
+          <span id="home-foot-text">档案 001 · 第 01 集 / 起点</span>
+        </div>
+
+        <!-- 章节选择：书页 -->
+        <div id="chapters" class="chapters" hidden>
+          <button id="book-back" class="book-back" type="button">‹ 返回首页</button>
+
+          <div class="book-stage">
+            <div class="book-head" aria-hidden="true">
+              <span class="book-head-rule"></span>
+              <span class="book-head-text">章节 · 档案</span>
+              <span class="book-head-rule"></span>
+            </div>
+
+            <div id="chapter-book" class="book">
+              <div class="book-cover" aria-hidden="true"></div>
+
+              <article class="page page-left">
+                <div class="page-frame" aria-hidden="true"></div>
+                <div class="page-inner"></div>
+              </article>
+
+              <article class="page page-right">
+                <div class="page-frame" aria-hidden="true"></div>
+                <div class="page-inner"></div>
+              </article>
+
+              <div class="spine" aria-hidden="true"></div>
+              <div class="bookmark" aria-hidden="true"><span id="bookmark-no">01</span></div>
+              <div id="book-tabs" class="book-tabs" role="tablist" aria-label="章节"></div>
+            </div>
+
+            <div class="book-nav">
+              <button id="book-prev" class="book-arrow" type="button" aria-label="上一章">‹</button>
+              <span id="book-counter" class="book-counter">第 01 / 01 集</span>
+              <button id="book-next" class="book-arrow" type="button" aria-label="下一章">›</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 全局中途回首页：独立于 #toolbar，不随工具栏 idle 消失 -->
+      <button id="btn-return-home" class="return-home" type="button" title="返回首页" hidden>
+        <span aria-hidden="true">‹</span><span>回首页</span>
+      </button>
+
+      <div id="return-home-mask" class="return-mask" hidden>
+        <div id="return-home-dialog" class="return-dialog" role="dialog" aria-modal="true"
+             aria-labelledby="return-home-title" aria-describedby="return-home-body">
+          <h2 id="return-home-title" class="return-title">离开本节？</h2>
+          <p id="return-home-body" class="return-body">进度会保存到当前节点。</p>
+          <div class="return-actions">
+            <button id="btn-return-cancel" class="return-btn" type="button">继续本节</button>
+            <button id="btn-return-confirm" class="return-btn danger" type="button">回首页</button>
+          </div>
+        </div>
+      </div>
+
+      <header id="toolbar" class="toolbar">
+        <div class="volume-group">
+          <button id="btn-mute" class="icon-button" type="button" title="静音（M）" aria-label="静音">
+            <svg class="icon icon-on" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z"></path>
+              <path d="M15.4 8.8a4.4 4.4 0 0 1 0 6.4"></path>
+              <path d="M17.8 6.2a8 8 0 0 1 0 11.6"></path>
+            </svg>
+            <svg class="icon icon-muted" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z"></path>
+              <path d="M16 9.5l5 5M21 9.5l-5 5"></path>
+            </svg>
+          </button>
+          <input id="volume" class="volume" type="range" min="0" max="100" step="1" value="100"
+                 aria-label="音量" title="音量">
+          <span id="volume-value" class="volume-value">100%</span>
+        </div>
+
+        <button id="btn-fullscreen" class="icon-button" type="button" title="全屏（F11）" aria-label="全屏">
+          <svg class="icon icon-enter" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"></path>
+          </svg>
+          <svg class="icon icon-exit" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"></path>
+          </svg>
+        </button>
+
+        <div id="menu-wrap" class="menu-wrap">
+          <button id="btn-menu" class="icon-button" type="button" title="菜单" aria-label="菜单" aria-haspopup="true">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16"></path>
+            </svg>
+          </button>
+          <div id="menu" class="menu" role="menu" hidden>
+            <button id="btn-home" class="menu-item" type="button" role="menuitem">返回首页</button>
+            <button id="btn-restart" class="menu-item" type="button" role="menuitem">从头开始第 1 集</button>
+            <button id="btn-quit" class="menu-item" type="button" role="menuitem">退出</button>
+          </div>
+        </div>
+      </header>
+
+      <div id="error" class="error" hidden>
+        <h1 id="error-title">无法开始播放</h1>
+        <p id="error-message"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../qte/qte-core.js"></script>
+  <script src="../../qte/qte-view.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第03集 · 答复｜答复簿交互 Demo</title>
+<style>
+/*__CSS__*/
+</style>
+</head>
+<body>
+<div id="viewport">
+  <div id="stage">
+    <img id="scene" src="assets/bg_confessional.png" alt="B1 告解室，克劳德坐在玻璃隔间里" draggable="false">
+    <div id="grade"></div>
+
+    <div id="chapter">
+      <div class="eyebrow">第 03 集 · INTERACTION DEMO</div>
+      <div class="chapter-title">答 复</div>
+      <div class="chapter-sub">B1 / 告解室 3 号 / 03:12</div>
+    </div>
+
+    <div id="clock">
+      <div class="time" id="clock-time">03:12</div>
+      <div class="place">B1 · 告解室 3 号</div>
+    </div>
+
+    <main id="chat-panel" aria-label="告解终端">
+      <div class="panel-head">
+        <div class="panel-title">
+          <svg viewBox="0 0 36 36" aria-hidden="true">
+            <g stroke="#d97757" stroke-width="2.6" stroke-linecap="round">
+              <line x1="18" y1="18" x2="18" y2="4"/><line x1="18" y1="18" x2="18" y2="4" transform="rotate(30 18 18)"/>
+              <line x1="18" y1="18" x2="18" y2="4" transform="rotate(60 18 18)"/><line x1="18" y1="18" x2="18" y2="4" transform="rotate(90 18 18)"/>
+              <line x1="18" y1="18" x2="18" y2="4" transform="rotate(120 18 18)"/><line x1="18" y1="18" x2="18" y2="4" transform="rotate(150 18 18)"/>
+              <line x1="18" y1="18" x2="18" y2="4" transform="rotate(180 18 18)"/><line x1="18" y1="18" x2="18" y2="4" transform="rotate(210 18 18)"/>
+              <line x1="18" y1="18" x2="18" y2="4" transform="rotate(240 18 18)"/><line x1="18" y1="18" x2="18" y2="4" transform="rotate(270 18 18)"/>
+              <line x1="18" y1="18" x2="18" y2="4" transform="rotate(300 18 18)"/><line x1="18" y1="18" x2="18" y2="4" transform="rotate(330 18 18)"/>
+            </g>
+            <circle cx="18" cy="18" r="2.3" fill="#d97757"/>
+          </svg>
+          <span>告解终端 / 值班席</span>
+        </div>
+        <div class="panel-meta"><span id="step-count">1 / 3</span> · CH.03</div>
+      </div>
+
+      <section id="ear" aria-live="polite">
+        <div class="ear-label">
+          <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+          <span>耳机</span>
+        </div>
+        <p id="ear-text">第二节。答复训练。开始。</p>
+      </section>
+
+      <section id="thread" aria-live="polite"></section>
+
+      <div id="composer-shell">
+        <div class="composer-row">
+          <span class="prompt">›</span>
+          <textarea id="composer" rows="1" spellcheck="false" aria-label="回复内容">累了就去休息一下，快去睡觉吧。</textarea>
+          <button id="send" type="button">发送</button>
+        </div>
+        <div class="composer-foot">
+          <div id="drop-hint">拖动或点击答复簿条目；选错可恢复原句</div>
+          <button id="restore" type="button">恢复原句</button>
+        </div>
+        <div id="not-sent">未发送</div>
+      </div>
+
+      <div id="offline-actions" hidden>
+        <button class="ghost-btn" id="send-anyway" type="button">再发一句</button>
+        <button class="ghost-btn primary" id="close-session" type="button">结束会话</button>
+      </div>
+    </main>
+
+    <aside id="answer-book" aria-label="答复训练第七课">
+      <div class="book-kicker">B1 · 值班席</div>
+      <h2 class="book-title">答复训练 · 第七课</h2>
+      <div class="book-rule"><b>不得夹杂私话。</b><br>照本答复。</div>
+      <div id="book-list"></div>
+      <div class="book-foot"><span>03:12</span><span>告解室 3</span></div>
+    </aside>
+
+    <div id="foot">拖动或点击答复簿条目 · 按 R 重新开始</div>
+
+
+    <div id="guide">
+      <div class="guide-card">
+        <div class="guide-kicker">第 03 集 / B1 · 03:12</div>
+        <h2 class="guide-title">操作说明</h2>
+        <p class="guide-leader">这是答复簿终端的交互 demo，不是视频。先选句，再发送。</p>
+        <ol class="guide-list">
+          <li><b>选句</b>：把右侧答复簿里的标准句拖进中间输入框；也可以直接点击那一行。</li>
+          <li><b>发送</b>：标准句覆盖她自己的回复后，点“发送”。选错了，点“恢复原句”退回自己的话。</li>
+          <li><b>结案</b>：第三问后她会离线。点“结束会话”结案；点“再发一句”会转旁听。</li>
+        </ol>
+        <div class="guide-actions">
+          <button class="guide-start" id="guide-start" type="button">开始</button>
+          <span class="guide-note">拖动 / 点击 / 发送</span>
+        </div>
+      </div>
+    </div>
+
+    <div id="result" hidden>
+      <div class="result-card">
+        <div class="result-mark" id="result-mark">○</div>
+        <div class="result-kicker" id="result-kicker">日课 · 第二行</div>
+        <h2 class="result-title" id="result-title">结案</h2>
+        <p class="result-sub" id="result-sub">下一节：处置</p>
+        <p class="result-note" id="result-note">按干净。手悬着，不算过。</p>
+        <div class="result-actions">
+          <button class="paper-btn" id="restart" type="button">重新开始</button>
+          <span class="result-hint">R</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+//__JS__
+</script>
+</body>
+</html>

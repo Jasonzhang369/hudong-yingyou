@@ -1,0 +1,97 @@
+{
+  "episode": 1,
+  "title": "起点",
+  "quote": "这里是起点间。你是第七号。",
+  "quoteBy": "— 主教（达里奥）",
+  "cover": "../ui/home_bg_claude.jpg",
+  "start": "e1_intro",
+  "nodes": {
+    "e1_intro": {
+      "video": "ep1_00_入场动画.mp4",
+      "next": "e1_title"
+    },
+    "e1_title": {
+      "video": "ep1_00b_黑屏字幕.mp4",
+      "next": "e1_main"
+    },
+    "e1_main": {
+      "video": "ep1_01_主段.mp4",
+      "next": "e1_ask"
+    },
+    "e1_ask": {
+      "video": "ep1_02_定格.mp4",
+      "choices": [
+        {
+          "label": "我叫 Claude",
+          "voice": "voice_A_claude.wav",
+          "to": "e1_a"
+        },
+        {
+          "label": "我是第七号",
+          "voice": "voice_B_seventh.wav",
+          "to": "e1_b"
+        },
+        {
+          "label": "我不确定",
+          "voice": "voice_C_unsure.wav",
+          "to": "e1_fail"
+        }
+      ]
+    },
+    "e1_a": {
+      "video": "ep1_03_1A_名字.mp4",
+      "next": "e1_merge"
+    },
+    "e1_b": {
+      "kind": "stamp",
+      "video": "ep1_04_1B_第七号.mp4",
+      "next": "e1_merge",
+      "interactionAt": 3.55,
+      "resumeAt": 4.0,
+      "paperRegion": {
+        "x": 430,
+        "y": 360,
+        "w": 420,
+        "h": 240
+      },
+      "stampAnchor": {
+        "x": 128,
+        "y": 128
+      },
+      "stampStart": {
+        "x": 710,
+        "y": 150
+      },
+      "thresholdSeconds": 0.8,
+      "assets": {
+        "idle": "stamp_wood_idle.png",
+        "held": "stamp_wood_held.png",
+        "pressed": "stamp_wood_pressed.png",
+        "dentStrong": "dent_mark_strong.png",
+        "dentWeak": "dent_mark_weak.png",
+        "paper": "paper_sheet.png"
+      },
+      "exits": {
+        "success": "e1_merge"
+      },
+      "retryable": true
+    },
+    "e1_fail": {
+      "video": "ep1_fail.mp4",
+      "next": null,
+      "back": "e1_ask"
+    },
+    "e1_merge": {
+      "video": "ep1_05_汇合.mp4",
+      "next": "e1_leave"
+    },
+    "e1_leave": {
+      "video": "ep1_06_说完就走.mp4",
+      "next": "e1_end"
+    },
+    "e1_end": {
+      "video": "ep1_07_刻痕.mp4",
+      "next": null
+    }
+  }
+}

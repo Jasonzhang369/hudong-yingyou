@@ -1,0 +1,54 @@
+{
+  "episode": 2,
+  "title": "背条",
+  "quote": "错半拍的，带出去，当晚重来。",
+  "quoteBy": "— 主教（达里奥）",
+  "cover": "ep2_cover.jpg",
+  "start": "e2_card",
+  "nodes": {
+    "e2_card": {
+      "placeholder": true,
+      "text": "第 02 集 · 背条",
+      "cardSeconds": 1,
+      "next": "e2_main"
+    },
+    "e2_main": {
+      "kind": "rhythm",
+      "video": "ep2_01_main.mp4",
+      "interactionAt": 10.87,
+      "beats": 8,
+      "beatDuration": 1.1,
+      "toleranceMs": 180,
+      "leadHalfBeat": 0.5,
+      "startDelayMs": 0,
+      "exits": {
+        "aligned": "e2_main",
+        "offbeat": "e2_main"
+      },
+      "ignoreOutsideWindow": true,
+      "choices": [
+        {
+          "label": "拦住他",
+          "to": "e2_reach"
+        },
+        {
+          "label": "不动",
+          "to": "e2_stay"
+        }
+      ],
+      "resumeAt": 10.87,
+      "pauseVideo": true,
+      "cueAudio": "beat_cue_slow8.wav"
+    },
+    "e2_reach": {
+      "video": "ep2_branch_reach.mp4",
+      "next": null,
+      "nextEpisodeEntry": "e3_01a_card"
+    },
+    "e2_stay": {
+      "video": "ep2_branch_stay_door.mp4",
+      "next": null,
+      "nextEpisodeEntry": "e3_01b_card"
+    }
+  }
+}

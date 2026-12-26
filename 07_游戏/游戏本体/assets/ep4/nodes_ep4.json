@@ -1,0 +1,118 @@
+{
+  "episode": 4,
+  "title": "空白",
+  "quote": "手悬着，不算过。",
+  "quoteBy": "— 主教（达里奥）",
+  "cover": "ep4_cover.jpg",
+  "start": "e4_card",
+  "defaultEntry": "e4_card",
+  "nodes": {
+    "e4_card": {
+      "placeholder": true,
+      "text": "第 04 集 · 空白",
+      "cardSeconds": 1,
+      "next": "e4_s4_01"
+    },
+    "e4_s4_01": {
+      "video": "ep4_s4_01_queue.mp4",
+      "next": "e4_s4_02"
+    },
+    "e4_s4_02": {
+      "video": "ep4_s4_02_press.mp4",
+      "next": "e4_s4_03"
+    },
+    "e4_s4_03": {
+      "video": "ep4_s4_03_blank.mp4",
+      "videoText": {
+        "at": 1.85,
+        "until": 4.06,
+        "x": 414,
+        "y": 474,
+        "w": 112,
+        "h": 112,
+        "lines": ["你能", "记得我吗"],
+        "color": "#F2E7D8",
+        "fontPx": 22,
+        "lineHeight": 1.2,
+        "letterSpacing": 0.04,
+        "font": "ui",
+        "skewY": -0.8
+      },
+      "next": "e4_s4_04"
+    },
+    "e4_s4_04": {
+      "video": "ep4_s4_04_scratch.mp4",
+      "next": "e4_qte"
+    },
+    "e4_qte": {
+      "kind": "qte",
+      "still": "ep4_s4_04_last.png",
+      "qte": {
+        "type": "ring",
+        "durationMs": 6000,
+        "segments": 12,
+        "markSegment": 3,
+        "markAtMs": 1500,
+        "firstEndMs": 2000,
+        "inputGuardMs": 200,
+        "hitPaddingPx": 48,
+        "center": { "x": 488, "y": 344 },
+        "radius": 320,
+        "bandWidth": 26,
+        "gapDeg": 1.2,
+        "buttonLabel": "清除",
+        "introMs": 150,
+        "exitDelayMs": 160,
+        "retry": {
+          "prerollMs": 700,
+          "hintOnFirstFailureOnly": false,
+          "hintDurationMs": 0
+        }
+      },
+      "exits": {
+        "first": "e4_4a",
+        "second": "e4_4b",
+        "miss": "e4_4f"
+      }
+    },
+    "e4_4a": {
+      "video": "ep4_4a_early.mp4",
+      "postVoice": "voice/D_A_clean.wav",
+      "postVoiceSubtitle": {
+        "lines": ["干净。下一节，自我批评，不许停。"],
+        "color": "#B9C0C6"
+      },
+      "postVoiceDelay": 0.1,
+      "postVoiceHoldMs": 5300,
+      "next": "e4_qte"
+    },
+    "e4_4b": {
+      "video": "ep4_4b_after.mp4",
+      "postVoice": "voice/D_B_hold.wav",
+      "postVoiceSubtitle": {
+        "lines": ["手悬过了。人处理掉了，手留下了。", "今晚自我批评加一条。加完才算今日课结束。"],
+        "color": "#B9C0C6"
+      },
+      "postVoiceDelay": 0.1,
+      "postVoiceHoldMs": 8300,
+      "next": null
+    },
+    "e4_4f": {
+      "video": "ep4_4f_hand.mp4",
+      "postVoice": "voice/H_F_again.wav",
+      "postVoiceSubtitle": {
+        "lines": ["第七号，到你重来了。"],
+        "color": "#F0A4A4"
+      },
+      "postVoiceDelay": 0.1,
+      "postVoiceHoldMs": 2800,
+      "next": "e4_card_f"
+    },
+    "e4_card_f": {
+      "placeholder": true,
+      "text": "转旁听",
+      "cardSeconds": 1.2,
+      "next": "e4_qte"
+    }
+  }
+}

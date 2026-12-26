@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1280, initial-scale=1">
+  <title>环形判定演示 · 第04集</title>
+  <link rel="stylesheet" href="qte.css">
+  <style>
+    :root { color-scheme: dark; }
+    html, body {
+      margin: 0;
+      width: 100%;
+      height: 100%;
+      background: #050607;
+      overflow: hidden;
+    }
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    #stage {
+      position: relative;
+      width: 1280px;
+      height: 720px;
+      overflow: hidden;
+      background: #0b0d0e;
+      flex: 0 0 auto;
+    }
+    #bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      user-select: none;
+      pointer-events: none;
+    }
+    #qte-mount {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+    }
+    .demo-hud {
+      position: absolute;
+      left: 18px;
+      top: 16px;
+      z-index: 20;
+      padding: 8px 11px;
+      border: 1px solid rgba(236, 220, 181, 0.25);
+      background: rgba(8, 10, 12, 0.72);
+      color: rgba(242, 230, 200, 0.78);
+      font: 12px/1.5 "Songti SC", "STSong", serif;
+      letter-spacing: 0.04em;
+      pointer-events: none;
+    }
+    body.clean .demo-hud { display: none; }
+    .demo-hud b { color: #f4e4bc; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main id="stage" aria-label="环形判定演示">
+    <img id="bg" src="S4-04_last.png" alt="">
+    <div id="qte-mount"></div>
+    <div class="demo-hud">
+      <b>环形判定演示</b> · 第04集 · R 重开<br>
+      前三格 / 3–12格 / 12格不按 三种结果 · 上一次：<span id="last-result">—</span>
+    </div>
+  </main>
+
+  <script src="qte-core.js"></script>
+  <script src="qte-view.js"></script>
+  <script>
+    (function () {
+      'use strict';
+
+      const mount = document.getElementById('qte-mount');
+      const bg = document.getElementById('bg');
+      const lastResult = document.getElementById('last-result');
+      const params = new URLSearchParams(window.location.search);
+      const clean = params.get('clean') === '1';
+      const manual = params.get('manual') === '1';
+      const autoStart = params.get('autostart') !== '0';
+      if (clean) document.body.classList.add('clean');
+
+      const config = {
+        type: 'ring',
+        durationMs: 6000,
+        segments: 12,
+        markSegment: 3,
+        markAtMs: 1500,
+        firstEndMs: 2000,
+        inputGuardMs: 200,
+        hitPaddingPx: 48,
+        center: { x: 488, y: 344 },
+        radius: 320,
+        bandWidth: 26,
+        gapDeg: 1.2,
+        notchAngleDeg: -90,
+        markSegmentBaseAngleDeg: -180,
+        buttonLabel: '清除',
+        introMs: 150,
+        exitDelayMs: 160,
+        retry: {
+          prerollMs: 700,
+          hintOnFirstFailureOnly: true,
+          hintDurationMs: 1200,
+        },
+      };
+
+      let controller = null;
+      let attempt = 1;
+      let hintShown = false;
+      let last = '—';
+
+      function showLast(result) {
+        last = result;
+        if (lastResult) lastResult.textContent = result;
+      }
+
+      function start(options) {
+        if (controller) controller.destroy();
+        const opts = options || {};
+        const nextAttempt = Number.isInteger(opts.attempt) ? opts.attempt : attempt;
+        const showHint = opts.showHint != null ? Boolean(opts.showHint) : hintShown;
+        controller = window.SacredQTE.mountRingQTE(mount, config, {
+          onResult(result, meta) {
+            showLast(result);
+            if (meta.firstFailure) hintShown = true;
+            if (!manual) {
+              window.setTimeout(function () {
+                if (result === 'first' || result === 'second') {
+                  attempt = 1;
+                  hintShown = false;
+                } else {
+                  attempt += 1;
+                }
+                start({ attempt, showHint: result !== 'marked' && hintShown });
+              }, 1400);
+            }
+          },
+          onFeedback() {
+            /* The player can hook audio here; the standard forbids Audio in QTE. */
+          },
+        });
+        attempt = nextAttempt;
+        controller.start({ attempt: nextAttempt, showHint });
+      }
+
+      function restart() {
+        attempt = 1;
+        hintShown = false;
+        start({ attempt: 1, showHint: false });
+      }
+
+      window.__qteDemo = {
+        start,
+        restart,
+        abort() { if (controller) controller.abort(); },
+        destroy() { if (controller) controller.destroy(); },
+        pause() { if (controller) controller.pause(); },
+        resume() { if (controller) controller.resume(); },
+        getSnapshot() { return controller ? controller.getSnapshot() : null; },
+        get lastResult() { return last; },
+      };
+
+      window.addEventListener('keydown', function (event) {
+        if (event.key === 'r' || event.key === 'R') {
+          event.preventDefault();
+          restart();
+        }
+      });
+
+      function boot() {
+        if (autoStart) start({ attempt: 1, showHint: false });
+      }
+
+      if (bg.decode) {
+        bg.decode().catch(function () {}).then(boot);
+      } else if (bg.complete) {
+        boot();
+      } else {
+        bg.addEventListener('load', boot, { once: true });
+      }
+    })();
+  </script>
+</body>
+</html>

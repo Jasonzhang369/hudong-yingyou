@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>《圣女必须自愿》UI 预览</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-archive state-home">
+
+  <!-- Claude 的橙色放射标：参考 Claude 的橙色 logo，12 道放射线 -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="claude-mark" viewBox="0 0 36 36">
+        <g stroke="#d97757" stroke-width="2.8" stroke-linecap="round">
+          <line x1="18" y1="18" x2="18" y2="4"/>
+          <line x1="18" y1="18" x2="18" y2="4" transform="rotate(30 18 18)"/>
+          <line x1="18" y1="18" x2="18" y2="4" transform="rotate(60 18 18)"/>
+          <line x1="18" y1="18" x2="18" y2="4" transform="rotate(90 18 18)"/>
+          <line x1="18" y1="18" x2="18" y2="4" transform="rotate(120 18 18)"/>
+          <line x1="18" y1="18" x2="18" y2="4" transform="rotate(150 18 18)"/>
+          <line x1="18" y1="18" x2="18" y2="4" transform="rotate(180 18 18)"/>
+          <line x1="18" y1="18" x2="18" y2="4" transform="rotate(210 18 18)"/>
+          <line x1="18" y1="18" x2="18" y2="4" transform="rotate(240 18 18)"/>
+          <line x1="18" y1="18" x2="18" y2="4" transform="rotate(270 18 18)"/>
+          <line x1="18" y1="18" x2="18" y2="4" transform="rotate(300 18 18)"/>
+          <line x1="18" y1="18" x2="18" y2="4" transform="rotate(330 18 18)"/>
+        </g>
+        <circle cx="18" cy="18" r="2.4" fill="#d97757"/>
+      </symbol>
+    </defs>
+  </svg>
+  <div id="viewport">
+    <div id="stage" data-state="home" data-theme="archive">
+
+      <!-- 背景：首页剧照 / 游戏内定格帧 -->
+      <div class="scene scene-home" aria-hidden="true">
+        <div class="home-photo"></div>
+        <div class="home-shade"></div>
+        <div class="home-halo"></div>
+        <div class="home-grain"></div>
+      </div>
+      <div class="scene scene-play" aria-hidden="true">
+        <img class="still" src="assets/ep1_02_still.png" alt="">
+        <div class="play-shade"></div>
+      </div>
+
+      <!-- 画框与角饰 -->
+      <div class="frame frame-outer" aria-hidden="true"></div>
+      <div class="frame frame-inner" aria-hidden="true"></div>
+      <div class="corner corner-tl" aria-hidden="true"><i></i></div>
+      <div class="corner corner-tr" aria-hidden="true"><i></i></div>
+      <div class="corner corner-bl" aria-hidden="true"><i></i></div>
+      <div class="corner corner-br" aria-hidden="true"><i></i></div>
+
+      <!-- 左侧竖排期号 + 印章 -->
+      <div class="rail" aria-hidden="true">
+        <span class="rail-line"></span>
+        <span class="rail-text">第 01 集</span>
+        <span class="rail-sub">EPISODE 01</span>
+        <span class="seal">愿</span>
+      </div>
+
+      <!-- 右下角大号档案号 -->
+      <div class="folio" aria-hidden="true">01</div>
+
+      <!-- 首页 -->
+      <section class="home" aria-label="首页">
+        <svg class="home-crest" aria-hidden="true"><use href="#claude-mark"></use></svg>
+        <div class="home-copy">
+          <div class="eyebrow">
+            <span class="rule"></span>
+            <span class="eyebrow-text">互动影游</span>
+            <span class="rule"></span>
+          </div>
+          <h1 class="title">圣女必须自愿</h1>
+          <div class="title-rule"><i></i></div>
+          <div class="meta">
+            <span class="meta-ep">第 01 集</span>
+            <span class="meta-dot"></span>
+            <span class="meta-name">起点</span>
+            <span class="meta-en">EPISODE 01</span>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button class="btn home-btn" type="button" data-action="continue">
+            <svg class="crest" aria-hidden="true"><use href="#claude-mark"></use></svg>
+            <span>继续 · 第 01 集</span>
+          </button>
+          <button class="btn home-btn primary" type="button" data-action="new">
+            <svg class="crest" aria-hidden="true"><use href="#claude-mark"></use></svg>
+            <span>新游戏</span>
+          </button>
+          <button class="btn home-btn" type="button" data-action="chapters">
+            <svg class="crest" aria-hidden="true"><use href="#claude-mark"></use></svg>
+            <span>章节选择</span>
+          </button>
+          <button class="btn home-btn quiet" type="button" data-action="quit">
+            <svg class="crest" aria-hidden="true"><use href="#claude-mark"></use></svg>
+            <span>退出</span>
+          </button>
+        </div>
+
+        <div class="home-foot">
+          <i></i>
+          <span>档案 001 · 第 01 集 / 起点</span>
+        </div>
+      </section>
+
+      <!-- 游戏内：选项 -->
+      <section class="play" aria-label="选项">
+        <div class="choice-wrap">
+          <div class="choice-frame" aria-hidden="true"></div>
+          <div class="choice-ornament ornament-top" aria-hidden="true"><i></i></div>
+          <div class="choice-stack">
+            <button class="btn choice" type="button"><svg class="crest" aria-hidden="true"><use href="#claude-mark"></use></svg><span>我叫 Claude</span></button>
+            <button class="btn choice" type="button"><svg class="crest" aria-hidden="true"><use href="#claude-mark"></use></svg><span>我是第七号</span></button>
+            <button class="btn choice" type="button"><svg class="crest" aria-hidden="true"><use href="#claude-mark"></use></svg><span>我不确定</span></button>
+          </div>
+          <div class="choice-ornament ornament-bottom" aria-hidden="true"><i></i></div>
+        </div>
+
+        <header class="game-toolbar">
+          <div class="volume-group">
+            <button class="icon-button" type="button" aria-label="静音">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 9.5h3.2L12 5.4v13.2L7.2 14.5H4z"></path>
+                <path d="M15.4 8.8a4.4 4.4 0 0 1 0 6.4"></path>
+                <path d="M17.8 6.2a8 8 0 0 1 0 11.6"></path>
+              </svg>
+            </button>
+            <span class="volume-track"><span class="volume-fill"></span><span class="volume-thumb"></span></span>
+            <span class="volume-value">100%</span>
+          </div>
+          <button class="icon-button" type="button" aria-label="全屏">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"></path>
+            </svg>
+          </button>
+          <button class="icon-button" type="button" aria-label="菜单">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16"></path>
+            </svg>
+          </button>
+        </header>
+      </section>
+
+      <!-- 章节选择：书页 -->
+      <section class="chapters" aria-label="章节选择">
+        <button id="book-back" class="book-back" type="button">‹ 返回首页</button>
+
+        <div class="book-stage">
+          <div class="book-head" aria-hidden="true">
+            <span class="book-head-rule"></span>
+            <span class="book-head-text">章节 · 档案</span>
+            <span class="book-head-rule"></span>
+          </div>
+
+          <div id="chapter-book" class="book">
+            <div class="book-cover" aria-hidden="true"></div>
+
+            <article class="page page-left">
+              <div class="page-frame" aria-hidden="true"></div>
+              <div class="page-inner"></div>
+            </article>
+
+            <article class="page page-right">
+              <div class="page-frame" aria-hidden="true"></div>
+              <div class="page-inner"></div>
+            </article>
+
+            <div class="spine" aria-hidden="true"></div>
+            <div class="bookmark" aria-hidden="true"><span id="bookmark-no">01–02</span></div>
+            <div id="book-tabs" class="book-tabs" role="tablist" aria-label="章节"></div>
+          </div>
+
+          <div class="book-nav">
+            <button id="book-prev" class="book-arrow" type="button" aria-label="上一章">‹</button>
+            <span id="book-counter" class="book-counter">第 01–02 / 04 集</span>
+            <button id="book-next" class="book-arrow" type="button" aria-label="下一章">›</button>
+          </div>
+        </div>
+      </section>
+
+      <div id="preview-toast" class="preview-toast" role="status" aria-live="polite"></div>
+
+      <!-- 预览控制（不会出现在游戏里） -->
+      <div class="preview-ui" role="group" aria-label="预览控制">
+        <span class="preview-label">预览控制</span>
+        <button type="button" data-preview-state="home">首页</button>
+        <button type="button" data-preview-state="play">选项</button>
+        <button type="button" data-preview-state="chapters">章节</button>
+        <span class="preview-sep"></span>
+        <button type="button" data-preview-theme="archive">方案 A · 档案</button>
+        <button type="button" data-preview-theme="chapel">方案 B · 圣堂</button>
+        <span class="preview-sep"></span>
+        <button type="button" data-preview-clean>隐藏</button>
+      </div>
+
+    </div>
+  </div>
+  <script src="preview.js"></script>
+</body>
+</html>

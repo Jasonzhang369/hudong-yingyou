@@ -1,0 +1,69 @@
+{
+  "S2_Darius_背条_全段.wav": {
+    "raw_peak": -1.0,
+    "gain_db": -2.0,
+    "final_peak": -3.0,
+    "dur": 9.1,
+    "trim_start": 0.45,
+    "trim_end": 9.55,
+    "clip_samples": 0,
+    "centroid": 1745.0,
+    "f0_med": 132.0,
+    "f0_mean": 132.9,
+    "f0_p25": 118.2,
+    "f0_p75": 156.9
+  },
+  "S2_Darius_01_就站那儿.wav": {
+    "raw_peak": -3.2,
+    "gain_db": 0.2,
+    "final_peak": -3.0,
+    "dur": 0.52,
+    "trim_start": 0.41,
+    "trim_end": 0.93,
+    "clip_samples": 0,
+    "centroid": 1046.0,
+    "f0_med": null
+  },
+  "S2_Darius_02_今日第一节_背条.wav": {
+    "raw_peak": -2.7,
+    "gain_db": -0.3,
+    "final_peak": -3.0,
+    "dur": 1.96,
+    "trim_start": 0.43,
+    "trim_end": 2.39,
+    "clip_samples": 0,
+    "centroid": 1708.0,
+    "f0_med": 126.7,
+    "f0_mean": 124.2,
+    "f0_p25": 114.2,
+    "f0_p75": 133.9
+  },
+  "S2_Darius_03_错半拍的_带出去_当晚重来.wav": {
+    "raw_peak": -1.9,
+    "gain_db": -1.1,
+    "final_peak": -3.0,
+    "dur": 3.34,
+    "trim_start": 0.41,
+    "trim_end": 3.75,
+    "clip_samples": 0,
+    "centroid": 1748.0,
+    "f0_med": 104.7,
+    "f0_mean": 95.3,
+    "f0_p25": 73.6,
+    "f0_p75": 107.8
+  },
+  "S2_Darius_04_开始.wav": {
+    "raw_peak": -5.7,
+    "gain_db": 2.7,
+    "final_peak": -3.0,
+    "dur": 0.56,
+    "trim_start": 0.35,
+    "trim_end": 0.91,
+    "clip_samples": 0,
+    "centroid": 2290.0,
+    "f0_med": 114.2,
+    "f0_mean": 115.0,
+    "f0_p25": 113.6,
+    "f0_p75": 115.5
+  }
+}

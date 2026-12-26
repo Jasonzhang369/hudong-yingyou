@@ -1,0 +1,15 @@
+PASS 1. 标准配置可以创建
+PASS 2. 非法配置抛出 QTEConfigError
+PASS 3. 199ms 输入被忽略，200ms 判 first
+PASS 4. 边界：1999 first / 2000 second / 5999 second / 6000 miss
+PASS 5. 一次尝试只接受第一次有效按下，onResult 只调用一次
+PASS 6. mark 只在 1500ms 触发一次，first 后不再触发
+PASS 7. 6000ms 无输入判 miss，5999ms 仍 RUNNING
+PASS 8. meta 的 attempt / elapsedMs / pressedAtMs / firstFailure 正确（只有 miss 算失败）
+PASS 9. 只有 12 格走完未按（miss）才算第一轮失败
+PASS 10. destroy 后不再回调
+PASS 11. 暂停 2s 后 elapsed 不增加，恢复后从原位置继续
+PASS 12. 结果后再按忽略，不产生第二个结果
+PASS 13. 1500ms 时已填满第 3 格，仍在第一窗口
+
+13/13 PASS

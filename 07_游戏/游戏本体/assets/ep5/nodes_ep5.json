@@ -1,0 +1,191 @@
+{
+  "episode": 5,
+  "title": "自责",
+  "quote": "今日未产生多余情绪。",
+  "quoteBy": "Claude",
+  "cover": "ep5_cover.jpg",
+  "start": "e5_s501",
+  "defaultEntry": "e5_s501",
+  "nextEpisode": 6,
+  "nodes": {
+    "e5_s501": {
+      "video": "ep5_s501.mp4",
+      "next": "e5_choice"
+    },
+    "e5_choice": {
+      "kind": "choiceStill",
+      "still": "ep5_s501_last.png",
+      "choices": [
+        {
+          "label": "不停，照着念完",
+          "to": "e5_review"
+        },
+        {
+          "label": "停两秒，看向那堵墙",
+          "to": "e5_s502"
+        },
+        {
+          "label": "改口：我按掉了一个人",
+          "to": "e5_f501"
+        }
+      ]
+    },
+    "e5_s502": {
+      "video": "ep5_s502.mp4",
+      "next": "e5_5a"
+    },
+    "e5_5a": {
+      "video": "ep5_5a.mp4",
+      "next": "e5_review_return"
+    },
+    "e5_f501": {
+      "video": "ep5_f501.mp4",
+      "next": "e5_fail"
+    },
+    "e5_fail": {
+      "placeholder": true,
+      "text": "转旁听",
+      "cardSeconds": 1.2,
+      "next": "e5_choice"
+    },
+    "e5_circle": {
+      "kind": "trace",
+      "still": "ep5_daypaper.png",
+      "trace": {
+        "center": {
+          "x": 384,
+          "y": 518
+        },
+        "targetRadius": 30,
+        "minRadius": 14,
+        "maxRadius": 56,
+        "minCoverage": 0.7,
+        "closeDistance": 45,
+        "startLeashPx": 120,
+        "rowBand": {
+          "x": 250,
+          "y": 470,
+          "w": 850,
+          "h": 96
+        }
+      },
+      "exits": {
+        "success": null
+      },
+      "traceStory": {
+        "title": "日 课",
+        "number": "第七号",
+        "rows": [
+          {
+            "text": "晨祷背条",
+            "x": 382,
+            "y": 279
+          },
+          {
+            "text": "答复训练",
+            "x": 392,
+            "y": 343
+          },
+          {
+            "text": "处置计时",
+            "x": 402,
+            "y": 412
+          },
+          {
+            "text": "自我批评",
+            "x": 414,
+            "y": 489
+          }
+        ],
+        "progress": [
+          {
+            "cx": 340,
+            "cy": 308,
+            "rx": 20,
+            "ry": 19
+          },
+          {
+            "cx": 354,
+            "cy": 372,
+            "rx": 20,
+            "ry": 19
+          },
+          {
+            "cx": 369,
+            "cy": 441,
+            "rx": 20,
+            "ry": 19
+          }
+        ],
+        "headSpeaker": "主教（耳机）",
+        "headLine": "准你在第四行落一圈。",
+        "headHoldMs": 2800,
+        "tailSpeaker": "主教（耳机）",
+        "tailLine": "今日课，过。",
+        "tailHoldMs": 1100,
+        "numberX": 590,
+        "numberY": 260
+      }
+    },
+    "e5_review_return": {
+      "kind": "review",
+      "still": "ep5_s501_first.png",
+      "reviewLines": [
+        {
+          "text": "她回到第一条。",
+          "color": "#B9C0C6",
+          "holdMs": 1200
+        }
+      ],
+      "next": "e5_review_read"
+    },
+    "e5_review": {
+      "kind": "review",
+      "still": "ep5_diary.png",
+      "reviewLines": [
+        {
+          "text": "第四节，自我批评。今日未产生多余情绪。",
+          "color": "#B9C0C6",
+          "holdMs": 0,
+          "pauseMs": 300,
+          "voice": "voice/D_Review_1.wav",
+          "still": "ep5_diary.png",
+          "stillZoomMs": 5600
+        },
+        {
+          "text": "反思已写进批评日记，呈我批阅。",
+          "color": "#B9C0C6",
+          "holdMs": 0,
+          "pauseMs": 2600,
+          "voice": "voice/D_Review_2.wav",
+          "still": "ep5_diary_close.png",
+          "stillFadeMs": 420,
+          "stillZoomMs": 4400
+        },
+        {
+          "text": "批阅合格。",
+          "color": "#B9C0C6",
+          "holdMs": 200,
+          "pauseMs": 300,
+          "voice": "voice/D_Review_3.wav",
+          "still": "ep5_s501_close.png",
+          "stillFadeMs": 420,
+          "stillZoomMs": 1900
+        }
+      ],
+      "next": "e5_circle"
+    },
+    "e5_review_read": {
+      "kind": "review",
+      "still": "ep5_s501_read.png",
+      "reviewLines": [
+        {
+          "text": "把剩下的念完。",
+          "color": "#B9C0C6",
+          "holdMs": 1400
+        }
+      ],
+      "next": "e5_review"
+    }
+  }
+}
